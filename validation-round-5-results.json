@@ -1,23 +1,23 @@
 {
   "as_of": "2026-12-03",
-  "status": "One new outcome publication verified; Illinois historical display clarified.",
+  "status": "Existing P20W apprenticeship report substantively verified; Illinois historical display clarified.",
   "new_publication_findings": [
-    "source-mo-114"
+    "source-mo-79"
   ],
   "category_counts": {
     "mixed": 14,
     "shared": 4,
     "background": 18,
-    "workforce": 63,
+    "workforce": 62,
     "uncertain": 14,
     "federal": 1
   },
   "entries": [
     {
-      "source_id": "source-mo-114",
+      "source_id": "source-mo-79",
       "disposition": "outcome_publication_confirmed",
       "rationale": "Separate workforce report. Its college section describes enrollment of apprentices, not outcomes of college programs. Do not promote MoSCORES or classify this as a shared outcome comparison.",
-      "evidence_file": "supplemental-sources.json"
+      "evidence_file": "validation-round-5-overrides.json"
     },
     {
       "source_id": "source-il-18",
@@ -33,5 +33,6 @@
     }
   ],
   "remaining_gaps": "Fourteen sources remain uncertain; current SDWORKS and HireWYO gaps also remain. Round-four gap table remains applicable.",
-  "evidence_enforcement": "procedural_only"
+  "evidence_enforcement": "procedural_only",
+  "catalog_correction": "The brief was already linked from source-mo-79. Its temporary duplicate source-mo-114 was consolidated into that existing entry.113 distinct sources,50 additions beyond63 baseline sites."
 }

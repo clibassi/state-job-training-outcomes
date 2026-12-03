@@ -1,9 +1,9 @@
 {
   "built_on": "2026-12-03",
   "counts": {
-    "sources": 114,
-    "added": 51,
-    "document_checked": 84,
+    "sources": 113,
+    "added": 50,
+    "document_checked": 83,
     "states": 51,
     "baseline_source_groups": 63
   },
@@ -2875,82 +2875,6 @@
     },
     {
       "state": "MO",
-      "name": "Missouri P20W — apprenticeship outcomes and data hub",
-      "url": "https://meric.mo.gov/p20w",
-      "description": "The P20W data hub links public research, including an apprenticeship outcomes brief.",
-      "outcomes": "Apprenticeship earnings described in the public brief",
-      "coverage": "Public reports are distinct from the restricted underlying P20W records.",
-      "caveat": "Current availability, complete provider coverage and non-Title-IV status are not established.",
-      "lane": "workforce",
-      "release": "Missouri P20W (MERIC/DHEWD): P20W landing page, data hub, FAQs, newsletters and the apprenticeship outcomes brief",
-      "links": [
-        {
-          "url": "https://meric.mo.gov/data",
-          "label": "Public data hub",
-          "locator": ""
-        },
-        {
-          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/P20W_Flyer_2026_0.pdf",
-          "label": "Report: P20W Flyer 2026 0",
-          "locator": ""
-        },
-        {
-          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf",
-          "label": "Report: Missouri P20W FAQs",
-          "locator": ""
-        },
-        {
-          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf",
-          "label": "Report: Apprenticeship Outcomes Brief",
-          "locator": ""
-        },
-        {
-          "url": "https://content.govdelivery.com/accounts/MODHEWD/bulletins/3e4675c",
-          "label": "Page: 3e4675c",
-          "locator": ""
-        },
-        {
-          "url": "https://content.govdelivery.com/accounts/MODHEWD/bulletins/3f8150f",
-          "label": "Page: 3f8150f",
-          "locator": ""
-        },
-        {
-          "url": "https://content.govdelivery.com/accounts/MODHEWD/bulletins/418827c",
-          "label": "Page: 418827c",
-          "locator": ""
-        }
-      ],
-      "evidence": [
-        {
-          "claim": "P20W records are restricted to approved users.",
-          "quote": "The data is only accessible to those with approved access and who have completed training.",
-          "source_title": "Missouri P20W — apprenticeship outcomes and data hub",
-          "source_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf",
-          "passage_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf#page=2",
-          "locator": "PDF page 2; FAQ: Who can access the data?",
-          "retrieval_date": "2026-12-02",
-          "reviewed_on": "2026-12-03",
-          "scope": "Missouri P20W (MERIC/DHEWD): P20W landing page, data hub, FAQs, newsletters and the apprenticeship outcomes brief",
-          "sha256": "24fefd1fa0ddae04f136d4ea079c0ea13f87d1f0ced2d2bda0e163344904e144"
-        }
-      ],
-      "packet_ids": [
-        "mo-lead-meric-p20w"
-      ],
-      "id": "source-mo-79",
-      "added": true,
-      "featured": false,
-      "baseline_rows": [],
-      "prior_notes": [],
-      "title_iv": "Not established",
-      "wioa": "See source-specific population",
-      "cohorts": "",
-      "evidence_status": "Source excerpt",
-      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "MO Missouri P20W — apprenticeship outcomes and data hub The P20W data hub links public research, including an apprenticeship outcomes brief. Apprenticeship earnings described in the public brief Public reports are distinct from the restricted underlying P20W records. See source-specific population  Missouri"
-    },
-    {
-      "state": "MO",
       "name": "Missouri WIOA annual performance reports",
       "url": "https://www.dol.gov/sites/dolgov/files/ETA/Performance/PY23%20Databooks/MO_Annual%20Performance%20Narrative%20PY23.pdf",
       "description": "Annual WIOA reports with performance results by workforce region.",
@@ -3002,27 +2926,70 @@
       "search": "MO Missouri WIOA annual performance reports Annual WIOA reports with performance results by workforce region. Negotiated and achieved WIOA performance indicators Workforce regions, not individual training providers. See source-specific population  Missouri"
     },
     {
-      "id": "source-mo-114",
       "state": "MO",
       "name": "Missouri apprenticeship outcomes (2026)",
-      "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf#page=6",
-      "lane": "workforce",
+      "url": "https://meric.mo.gov/p20w",
       "description": "A state research brief on registered apprenticeships.",
       "outcomes": "Completion, employment and annualized wages",
       "coverage": "Occupation-level apprenticeship results, plus a separate college-enrollment analysis.",
       "caveat": "The report does not compare college-program outcomes or resolve MoSCORES coverage. Completion for 2016–2025 starts equals completions divided by completed plus canceled apprenticeships; active apprentices are excluded.",
+      "lane": "workforce",
       "release": "Missouri P20W / MDHEWD, 2026 brief",
-      "wioa": "Registered apprenticeships; WIOA funding not established",
-      "title_iv": "Not established",
-      "cohorts": "Measure-specific; see evidence scope",
       "links": [
         {
-          "label": "P20W research hub",
-          "url": "https://meric.mo.gov/p20w",
-          "locator": "P20W Insights"
+          "label": "Verified apprenticeship outcomes (2026)",
+          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf#page=6",
+          "locator": "PDF pages 5–9"
+        },
+        {
+          "url": "https://meric.mo.gov/data",
+          "label": "Public data hub",
+          "locator": ""
+        },
+        {
+          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/P20W_Flyer_2026_0.pdf",
+          "label": "Report: P20W Flyer 2026 0",
+          "locator": ""
+        },
+        {
+          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf",
+          "label": "Report: Missouri P20W FAQs",
+          "locator": ""
+        },
+        {
+          "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf",
+          "label": "Report: Apprenticeship Outcomes Brief",
+          "locator": ""
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/MODHEWD/bulletins/3e4675c",
+          "label": "Page: 3e4675c",
+          "locator": ""
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/MODHEWD/bulletins/3f8150f",
+          "label": "Page: 3f8150f",
+          "locator": ""
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/MODHEWD/bulletins/418827c",
+          "label": "Page: 418827c",
+          "locator": ""
         }
       ],
       "evidence": [
+        {
+          "claim": "P20W records are restricted to approved users.",
+          "quote": "The data is only accessible to those with approved access and who have completed training.",
+          "source_title": "Missouri P20W — apprenticeship outcomes and data hub",
+          "source_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf",
+          "passage_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf#page=2",
+          "locator": "PDF page 2; FAQ: Who can access the data?",
+          "retrieval_date": "2026-12-02",
+          "reviewed_on": "2026-12-03",
+          "scope": "Missouri P20W (MERIC/DHEWD): P20W landing page, data hub, FAQs, newsletters and the apprenticeship outcomes brief",
+          "sha256": "24fefd1fa0ddae04f136d4ea079c0ea13f87d1f0ced2d2bda0e163344904e144"
+        },
         {
           "claim": "Publishes apprenticeship completion, employment and wage results by occupation.",
           "quote": "Completion Premium - Annualized Wages 5-Years Post-exit",
@@ -3035,15 +3002,22 @@
           "sha256": "1a8c837464e3d8be61cee687f61626053ee9ce76be4c1c897b3da66d62794e42"
         }
       ],
-      "review_disposition": "outcome_publication_confirmed",
-      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "rationale": "Separate workforce report. Its college section describes enrollment of apprentices, not outcomes of college programs. Do not promote MoSCORES or classify this as a shared outcome comparison.",
+      "packet_ids": [
+        "mo-lead-meric-p20w"
+      ],
+      "id": "source-mo-79",
       "added": true,
       "featured": false,
       "baseline_rows": [],
       "prior_notes": [],
+      "title_iv": "Not established",
+      "wioa": "Registered apprenticeships; WIOA funding not established",
+      "cohorts": "Measure-specific; see evidence scope",
       "evidence_status": "Source excerpt",
-      "search": "MO Missouri apprenticeship outcomes (2026) A state research brief on registered apprenticeships. Completion, employment and annualized wages Occupation-level apprenticeship results, plus a separate college-enrollment analysis. Registered apprenticeships; WIOA funding not established Measure-specific; see evidence scope Missouri"
+      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
+      "search": "MO Missouri apprenticeship outcomes (2026) A state research brief on registered apprenticeships. Completion, employment and annualized wages Occupation-level apprenticeship results, plus a separate college-enrollment analysis. Registered apprenticeships; WIOA funding not established Measure-specific; see evidence scope Missouri",
+      "review_disposition": "outcome_publication_confirmed",
+      "rationale": "Separate workforce report. Its college section describes enrollment of apprentices, not outcomes of college programs. Do not promote MoSCORES or classify this as a shared outcome comparison."
     },
     {
       "id": "source-mo-31",

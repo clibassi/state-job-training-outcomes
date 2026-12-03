@@ -1,8 +1,8 @@
 # Source verification — December 3, 2026
 
-The continued review found **four additional outcome publications**: California apprenticeship and college report chapters, South Dakota’s historical completion table, Wyoming’s historical provider outcome table, and a current Nevada workforce-board report. Further checks added Oregon’s aggregate WIOA training summary and Missouri’s 2026 apprenticeship brief. These findings correct earlier gaps; historical reports do not establish current portal access.
+The continued review found **four additional outcome publications**: California apprenticeship and college report chapters, South Dakota’s historical completion table, Wyoming’s historical provider outcome table, and a current Nevada workforce-board report. Further checks added Oregon’s aggregate WIOA training summary and verified the apprenticeship brief already linked from Missouri’s P20W entry. These findings correct earlier gaps; historical reports do not establish current portal access.
 
-The directory now contains **114 sources**, including **51 additions beyond the original ZIP’s 63 grouped websites**: **14 college/noncollege tools or reports**, **4 shared sites with separate views**, **63 workforce sources**, **18 college/background sources**, **14 sources with coverage to confirm**, and **1 federal reference**. These are source counts, not state counts. Two historically confirmed sources—South Dakota and Wyoming—also retain current-access gaps.
+The directory now contains **113 sources**, including **50 additions beyond the original ZIP’s 63 grouped websites**: **14 college/noncollege tools or reports**, **4 shared sites with separate views**, **62 workforce sources**, **18 college/background sources**, **14 sources with coverage to confirm**, and **1 federal reference**. These are source counts, not state counts. Two historically confirmed sources—South Dakota and Wyoming—also retain current-access gaps.
 
 ## New findings from the continuation
 
@@ -57,7 +57,7 @@ The table preserves all 16 prior gaps, including the current-access limits of th
 
 ## Evidence and limits
 
-[Round-five results](validation-round-5-results.json) record the Missouri addition and Illinois clarification. [Round-four results](validation-round-4-results.json) preserve the 16-source audit and distinguish new publications from unresolved portal claims. [Round-three results](validation-round-3-results.json) remain a historical record of the earlier 43-source pass; its counts and California classification are superseded here. Exact excerpts, passage links, retrieval dates and release scopes are embedded in directory cards and the citation trail. New PDF table claims were visually checked against the published pages.
+[Round-five results](validation-round-5-results.json) record the Missouri verification, consolidation of its temporary duplicate card, and Illinois clarification. [Round-four results](validation-round-4-results.json) preserve the 16-source audit and distinguish new publications from unresolved portal claims. [Round-three results](validation-round-3-results.json) remain a historical record of the earlier 43-source pass; its counts and California classification are superseded here. Exact excerpts, passage links, retrieval dates and release scopes are embedded in directory cards and the citation trail. New PDF table claims were visually checked against the published pages.
 
 Noncollege, noncredit, WIOA participation and non-Title-IV status remain distinct. Publication is not a certification of measure validity, complete coverage or comparable populations. No dashboard values were normalized or ingested; collection workflows and comparison applications were not changed. Citation enforcement remains **procedural only**; the documentation harness mechanical gate is not implemented.
 

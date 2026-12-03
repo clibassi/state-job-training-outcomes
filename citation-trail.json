@@ -680,19 +680,6 @@
     "reviewed_on": "2026-12-03"
   },
   {
-    "source_id": "source-mo-79",
-    "claim": "P20W records are restricted to approved users.",
-    "quote": "The data is only accessible to those with approved access and who have completed training.",
-    "source_title": "Missouri P20W — apprenticeship outcomes and data hub",
-    "source_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf",
-    "passage_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf#page=2",
-    "locator": "PDF page 2; FAQ: Who can access the data?",
-    "retrieval_date": "2026-12-02",
-    "reviewed_on": "2026-12-03",
-    "scope": "Missouri P20W (MERIC/DHEWD): P20W landing page, data hub, FAQs, newsletters and the apprenticeship outcomes brief",
-    "sha256": "24fefd1fa0ddae04f136d4ea079c0ea13f87d1f0ced2d2bda0e163344904e144"
-  },
-  {
     "source_id": "source-mo-80",
     "claim": "The plan reports adding higher-education graduates and wages to the MoSCORES tool; it prints no outcome numbers.",
     "quote": "Update the MoSCORES web tool with higher education graduates and wages as",
@@ -706,7 +693,20 @@
     "sha256": "d60f0b7f3b3411e96561b3978d4928390a982306bad9395e45147cbab585a9ec"
   },
   {
-    "source_id": "source-mo-114",
+    "source_id": "source-mo-79",
+    "claim": "P20W records are restricted to approved users.",
+    "quote": "The data is only accessible to those with approved access and who have completed training.",
+    "source_title": "Missouri P20W — apprenticeship outcomes and data hub",
+    "source_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf",
+    "passage_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/07/Missouri%20P20W%20FAQs.pdf#page=2",
+    "locator": "PDF page 2; FAQ: Who can access the data?",
+    "retrieval_date": "2026-12-02",
+    "reviewed_on": "2026-12-03",
+    "scope": "Missouri P20W (MERIC/DHEWD): P20W landing page, data hub, FAQs, newsletters and the apprenticeship outcomes brief",
+    "sha256": "24fefd1fa0ddae04f136d4ea079c0ea13f87d1f0ced2d2bda0e163344904e144"
+  },
+  {
+    "source_id": "source-mo-79",
     "claim": "Publishes apprenticeship completion, employment and wage results by occupation.",
     "quote": "Completion Premium - Annualized Wages 5-Years Post-exit",
     "source_title": "Missouri Apprenticeship Outcomes Brief (2026)",
