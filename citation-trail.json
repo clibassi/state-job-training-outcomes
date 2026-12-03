@@ -231,6 +231,18 @@
     "sha256": "87797a53bd66ba46d508d7c571d3f7ff0d821cb127a290c2b9160fc0b5674f3a"
   },
   {
+    "source_id": "source-il-18",
+    "claim": "The search guide describes occupation pay information. This is not evidence of earnings for the selected training program’s graduates.",
+    "quote": "Associated Job Families & Occupations",
+    "source_title": "Illinois workNet — WIOA Training Program/Provider guide",
+    "source_url": "https://www.illinoisworknet.com/DownloadPrint/WIOATrainingGuide.pdf",
+    "passage_url": "https://www.illinoisworknet.com/DownloadPrint/WIOATrainingGuide.pdf#page=3",
+    "scope": "Current linked three-page guide accessed December 3, 2026; page 3 directs users to occupational pay rates. Public program-level graduate outcomes remain unconfirmed.",
+    "locator": "PDF page 3",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
     "source_id": "source-il-107",
     "claim": "The study follows WIA and TAA training participants who exited in 2012Q2.",
     "quote": "WIA and TAA program participants who exited training in 2012Q2",
@@ -440,6 +452,30 @@
     "sha256": "190b3591cdf3451fd5e98e03fb11c941db485a9e1761d524626f7ab36ed43aa2"
   },
   {
+    "source_id": "source-mo-31",
+    "claim": "Private-provider listings need not have performance results because many providers do not report individual student records.",
+    "quote": "especially private education providers, are not required to report individual student records to MDHEWD",
+    "source_title": "MoSCORES — Methodology and Notes (December 2024)",
+    "source_url": "https://scorecard.mo.gov/Docs/Scorecard%20Methodology%20Page%20-%20Dec2024.pdf",
+    "passage_url": "https://scorecard.mo.gov/Docs/Scorecard%20Methodology%20Page%20-%20Dec2024.pdf#page=4",
+    "scope": "December 2024 methodology, linked from the live finder on December 3, 2026. Explains a possible data gap; does not diagnose the two selected programs.",
+    "locator": "PDF page 4",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "source_id": "source-mo-31",
+    "claim": "The two selected non-college Performance pages loaded but showed no outcome values.",
+    "quote": "No Data available",
+    "source_title": "MoSCORES — selected program Performance pages",
+    "source_url": "https://scorecard.mo.gov/Search",
+    "passage_url": "https://scorecard.mo.gov/Search",
+    "scope": "Browser observation on December 3, 2026: 160 Driving Academy (St Louis) Class A CDL, 160 hours; C1 Truck Driver Training (Strafford) Class A, 4 weeks. Display evidence only; no normalized data. Does not establish availability elsewhere.",
+    "locator": "Search by school; open program; choose Performance. Session-dependent pages expose no reliable deep link to the selected result.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
     "source_id": "source-mt-33",
     "claim": "Table of apprenticeship completers by occupation: first-year wage.",
     "quote": "Figure 14: Average Wage in First Year After Graduation by Occupation",
@@ -505,6 +541,18 @@
     "sha256": "e76d44d985407400b0c85af99219d3e262a18fbfaca841eaec078f26ab54993e"
   },
   {
+    "source_id": "source-nc-34",
+    "claim": "TOWER describes an education-student population; this is distinct from the broader workforce reporting in CFS.",
+    "quote": "students who attended public universities, high schools, and community colleges in North Carolina.",
+    "source_title": "NC TOWER — About Us",
+    "source_url": "https://tower.nc.gov/about-us",
+    "passage_url": "https://tower.nc.gov/about-us#:~:text=students%20who%20attended%20public%20universities%2C%20high%20schools%2C%20and%20community%20colleges%20in%20North%20Carolina.",
+    "scope": "Publisher scope description accessed December 3, 2026; does not establish outcomes for independent training providers.",
+    "locator": "About Us",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
     "source_id": "source-nc-83",
     "claim": "Measures include average wage.",
     "quote": "average wage of those employed •",
@@ -529,6 +577,18 @@
     "reviewed_on": "2026-12-03",
     "scope": "CFS Evaluation Report 2025",
     "sha256": "e6167ad22300b49ecf7411968c5292b5c113c27959a6038903808557b47968c7"
+  },
+  {
+    "source_id": "source-nc-35",
+    "claim": "The 2025 report has WIOA adult outcomes as well as community-college and UNC sections; reporting levels differ.",
+    "quote": "WIOA Title I Adult Program Outcomes",
+    "source_title": "North Carolina Common Follow-up System Evaluation Report 2025",
+    "source_url": "https://www.commerce.nc.gov/cfs-evaluation-report-2025/open",
+    "passage_url": "https://www.commerce.nc.gov/cfs-evaluation-report-2025/open#page=2",
+    "scope": "2025 evaluation report, contents on PDF pages 2–3. Confirms workforce and education reporting in one document; not a provider-by-provider comparison.",
+    "locator": "PDF pages 2–3; WIOA results begin printed page 6; community-college CTE page 38; UNC page 76.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
   },
   {
     "source_id": "source-oh-96",

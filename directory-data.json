@@ -3,7 +3,7 @@
   "counts": {
     "sources": 111,
     "added": 48,
-    "document_checked": 52,
+    "document_checked": 54,
     "states": 51,
     "baseline_source_groups": 63
   },
@@ -1344,17 +1344,35 @@
       "name": "Illinois workNet Approved Training Providers and Programs (ETPL) search",
       "url": "https://www.illinoisworknet.com/Training/Pages/WIOATrainingProgramSearch.aspx",
       "lane": "uncertain",
-      "description": "Program information tool; relevant outcome coverage needs confirmation.",
+      "description": "Search for WIOA-approved training programs and compare program details.",
       "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "Non-college coverage needs confirmation; see the source-specific evidence.",
-      "caveat": "Source scope and current availability need confirmation.",
-      "evidence_status": "Coverage qualified",
+      "coverage": "The current search guide confirms a training catalog; public graduate employment and earnings results remain unconfirmed.",
+      "caveat": "The guide links to pay rates for associated occupations. Those wages describe jobs, not measured outcomes of a training program’s graduates.",
+      "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         21
       ],
-      "links": [],
-      "evidence": [],
+      "links": [
+        {
+          "url": "https://www.illinoisworknet.com/DownloadPrint/WIOATrainingGuide.pdf",
+          "label": "Training-search guide",
+          "locator": "PDF page 3"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "The search guide describes occupation pay information. This is not evidence of earnings for the selected training program’s graduates.",
+          "quote": "Associated Job Families & Occupations",
+          "source_title": "Illinois workNet — WIOA Training Program/Provider guide",
+          "source_url": "https://www.illinoisworknet.com/DownloadPrint/WIOATrainingGuide.pdf",
+          "passage_url": "https://www.illinoisworknet.com/DownloadPrint/WIOATrainingGuide.pdf#page=3",
+          "scope": "Current linked three-page guide accessed December 3, 2026; page 3 directs users to occupational pay rates. Public program-level graduate outcomes remain unconfirmed.",
+          "locator": "PDF page 3",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
       "prior_notes": [
         "Landing page opened: search results are not in readable page text (JS) so no program row confirmed. Glossary (opened) defines employment rate (completers who exited WIOA and got any job / completers exiting), average wage for all jobs, wage range 25th-75th; reports only if >=5 people; outcomes for WIOA participants. Quote from search snippet of glossary. IPATS performance tool is authorized-users only. DOL data-quality flag for IL. Related public/private college search: TrainingProgramSearch.aspx (no outcomes stated)."
       ],
@@ -1364,7 +1382,7 @@
       "release": "Original review: 2026-12-02",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "IL Illinois workNet Approved Training Providers and Programs (ETPL) search Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Non-college coverage needs confirmation; see the source-specific evidence. WIOA-funded participants past three years Illinois"
+      "search": "IL Illinois workNet Approved Training Providers and Programs (ETPL) search Search for WIOA-approved training programs and compare program details. Outcome publication not yet confirmed The current search guide confirms a training catalog; public graduate employment and earnings results remain unconfirmed. WIOA-funded participants past three years Illinois"
     },
     {
       "state": "IL",
@@ -2611,10 +2629,10 @@
       "name": "MoSCORES",
       "url": "https://scorecard.mo.gov",
       "lane": "uncertain",
-      "description": "A combined program finder; public non-college outcome coverage remains unconfirmed.",
-      "outcomes": "Employment and earnings described in the methodology",
-      "coverage": "Colleges, truck-driving schools and apprenticeships share a catalog; outcome coverage remains unconfirmed.",
-      "caveat": "Program outcomes were not reached. Current access and non-college result coverage remain unconfirmed.",
+      "description": "A shared catalog of college programs and independent training providers, with program Performance pages.",
+      "outcomes": "Employment rates and annualized median wages after completion, when available",
+      "coverage": "College and non-college programs share the finder. Published non-college outcome values remain unconfirmed.",
+      "caveat": "Checked December 3, 2026: the Performance pages for 160 Driving Academy’s Class A CDL program and C1 Truck Driver Training’s Class A program displayed “No Data available.” This does not establish the availability of results for other programs. The methodology explains that many private providers do not report student records.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
@@ -2654,6 +2672,28 @@
           "reviewed_on": "2026-12-03",
           "scope": "Bounded acquisition and access audit. Roster is supporting context; no outcome extract or current data release established.",
           "sha256": "190b3591cdf3451fd5e98e03fb11c941db485a9e1761d524626f7ab36ed43aa2"
+        },
+        {
+          "claim": "Private-provider listings need not have performance results because many providers do not report individual student records.",
+          "quote": "especially private education providers, are not required to report individual student records to MDHEWD",
+          "source_title": "MoSCORES — Methodology and Notes (December 2024)",
+          "source_url": "https://scorecard.mo.gov/Docs/Scorecard%20Methodology%20Page%20-%20Dec2024.pdf",
+          "passage_url": "https://scorecard.mo.gov/Docs/Scorecard%20Methodology%20Page%20-%20Dec2024.pdf#page=4",
+          "scope": "December 2024 methodology, linked from the live finder on December 3, 2026. Explains a possible data gap; does not diagnose the two selected programs.",
+          "locator": "PDF page 4",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The two selected non-college Performance pages loaded but showed no outcome values.",
+          "quote": "No Data available",
+          "source_title": "MoSCORES — selected program Performance pages",
+          "source_url": "https://scorecard.mo.gov/Search",
+          "passage_url": "https://scorecard.mo.gov/Search",
+          "scope": "Browser observation on December 3, 2026: 160 Driving Academy (St Louis) Class A CDL, 160 hours; C1 Truck Driver Training (Strafford) Class A, 4 weeks. Display evidence only; no normalized data. Does not establish availability elsewhere.",
+          "locator": "Search by school; open program; choose Performance. Session-dependent pages expose no reliable deep link to the selected result.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
         }
       ],
       "prior_notes": [
@@ -2669,7 +2709,7 @@
         "mo-moscores"
       ],
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "MO MoSCORES A combined program finder; public non-college outcome coverage remains unconfirmed. Employment and earnings described in the methodology Colleges, truck-driving schools and apprenticeships share a catalog; outcome coverage remains unconfirmed. ETPL listing only (eligibility)  Missouri"
+      "search": "MO MoSCORES A shared catalog of college programs and independent training providers, with program Performance pages. Employment rates and annualized median wages after completion, when available College and non-college programs share the finder. Published non-college outcome values remain unconfirmed. ETPL listing only (eligibility)  Missouri"
     },
     {
       "id": "source-mt-33",
@@ -3174,17 +3214,40 @@
       "name": "NC TOWER report builder",
       "url": "https://tower.nc.gov/report",
       "lane": "uncertain",
-      "description": "Program information tool; relevant outcome coverage needs confirmation.",
-      "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "College-oriented source; non-college provider coverage has not been established.",
-      "caveat": "Source scope and current availability need confirmation.",
-      "evidence_status": "Coverage qualified",
+      "description": "Employment, earnings and further-education outcomes for students from North Carolina public universities, high schools and community colleges.",
+      "outcomes": "Employment, wages and further enrollment",
+      "coverage": "Education-system coverage is documented. Independent non-college training-provider outcomes are not established by this tool’s scope description.",
+      "caveat": "TOWER is distinct from North Carolina’s Common Follow-up System reports and NCWorks reports, which also cover workforce programs. College noncredit training still has a college provider.",
+      "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         39
       ],
-      "links": [],
-      "evidence": [],
+      "links": [
+        {
+          "url": "https://tower.nc.gov/about-us",
+          "label": "TOWER scope and methods",
+          "locator": ""
+        },
+        {
+          "url": "https://www.commerce.nc.gov/common-follow-system-evaluation-report",
+          "label": "Separate CFS workforce and education reports",
+          "locator": ""
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "TOWER describes an education-student population; this is distinct from the broader workforce reporting in CFS.",
+          "quote": "students who attended public universities, high schools, and community colleges in North Carolina.",
+          "source_title": "NC TOWER — About Us",
+          "source_url": "https://tower.nc.gov/about-us",
+          "passage_url": "https://tower.nc.gov/about-us#:~:text=students%20who%20attended%20public%20universities%2C%20high%20schools%2C%20and%20community%20colleges%20in%20North%20Carolina.",
+          "scope": "Publisher scope description accessed December 3, 2026; does not establish outcomes for independent training providers.",
+          "locator": "About Us",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
       "prior_notes": [
         "Program/institution earnings and employment by graduates, but only public colleges (CC, UNC, DPI), no private or non-college providers; report builder is interactive, no program rows readable; full datasets downloadable from its Data Sets page. NCWorks Commission Measuring Performance reports are whole-program grain, tables are images. NJ-style combined tool (NCWorks) not found."
       ],
@@ -3194,7 +3257,7 @@
       "release": "Original review: 2026-12-02",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "NC NC TOWER report builder Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed College-oriented source; non-college provider coverage has not been established. not stated  North Carolina"
+      "search": "NC NC TOWER report builder Employment, earnings and further-education outcomes for students from North Carolina public universities, high schools and community colleges. Employment, wages and further enrollment Education-system coverage is documented. Independent non-college training-provider outcomes are not established by this tool’s scope description. not stated  North Carolina"
     },
     {
       "state": "NC",
@@ -3252,7 +3315,7 @@
       "description": "Evaluation and operational reports covering education and workforce programs.",
       "outcomes": "Employment and earnings, including apprenticeship and workforce programs",
       "coverage": "Workforce-program and education results share a reporting system; reporting levels differ.",
-      "caveat": "Source scope and current availability need confirmation.",
+      "caveat": "The 2025 evaluation report is publicly available. It includes statewide workforce-program and education outcomes, with differing populations and reporting levels; it does not establish a comparison of individual independent training providers alongside colleges.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
@@ -3362,6 +3425,17 @@
           "reviewed_on": "2026-12-03",
           "scope": "CFS Evaluation Report 2025",
           "sha256": "e6167ad22300b49ecf7411968c5292b5c113c27959a6038903808557b47968c7"
+        },
+        {
+          "claim": "The 2025 report has WIOA adult outcomes as well as community-college and UNC sections; reporting levels differ.",
+          "quote": "WIOA Title I Adult Program Outcomes",
+          "source_title": "North Carolina Common Follow-up System Evaluation Report 2025",
+          "source_url": "https://www.commerce.nc.gov/cfs-evaluation-report-2025/open",
+          "passage_url": "https://www.commerce.nc.gov/cfs-evaluation-report-2025/open#page=2",
+          "scope": "2025 evaluation report, contents on PDF pages 2–3. Confirms workforce and education reporting in one document; not a provider-by-provider comparison.",
+          "locator": "PDF pages 2–3; WIOA results begin printed page 6; community-college CTE page 38; UNC page 76.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
         }
       ],
       "prior_notes": [
