@@ -1,9 +1,9 @@
 {
   "built_on": "2026-12-03",
   "counts": {
-    "sources": 113,
-    "added": 50,
-    "document_checked": 83,
+    "sources": 114,
+    "added": 51,
+    "document_checked": 84,
     "states": 51,
     "baseline_source_groups": 63
   },
@@ -1628,15 +1628,20 @@
       "url": "https://www.illinoisworknet.com/Training/Pages/WIOATrainingProgramSearch.aspx",
       "lane": "uncertain",
       "description": "Search for WIOA-approved training programs and compare program details.",
-      "outcomes": "Program-outcome fields for employment and median wages; populated values not yet confirmed",
+      "outcomes": "Current program-outcome fields; historical college completion, hiring and wage examples",
       "coverage": "Program outcome tables exist; two sampled driving schools had empty/dash cells.",
-      "caveat": "The guide’s occupational pay figures describe jobs. Separate program-outcome tables are present, but the sampled pages did not establish populated graduate results.",
+      "caveat": "The 2015 guide shows populated DePaul outcomes alongside empty DCG and Directions Training examples. Current inspected independent-provider examples also lack values. Public noncollege outcome coverage remains unresolved; no source-wide absence is inferred.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         21
       ],
       "links": [
+        {
+          "label": "Historical search guide (2015)",
+          "url": "https://www.illinoisworknet.com/DownloadPrint/WIOA%20Approved%20Training%20Programs%20Overview.pdf#page=4",
+          "locator": "PDF pages 4, 8–9"
+        },
         {
           "url": "https://apps.illinoisworknet.com/IwnProfiles/etpl",
           "label": "Open live training search",
@@ -1681,6 +1686,17 @@
           "scope": "Effective August11,2026, version5. Policy description, not proof that specific program cells have values; see batch2 Professional Truck Driving School/Kotra/Illinois Valley checks.",
           "retrieval_date": "2026-12-03",
           "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The historical guide illustrates populated university outcomes but empty independent-provider examples.",
+          "quote": "See participant results.",
+          "source_title": "Illinois workNet — WIOA Approved Training Programs Overview (2015)",
+          "source_url": "https://www.illinoisworknet.com/DownloadPrint/WIOA%20Approved%20Training%20Programs%20Overview.pdf",
+          "passage_url": "https://www.illinoisworknet.com/DownloadPrint/WIOA%20Approved%20Training%20Programs%20Overview.pdf#page=4",
+          "locator": "PDF page 4",
+          "scope": "October 15, 2015 guide. PDF pages 4 and 8 show DePaul completion, hiring and wage fields; DCG and Directions Training examples display no performance data. Page 9 compares program descriptions. These screenshots establish historical display only, not current independent-provider outcomes; no values normalized.",
+          "retrieval_date": "2026-12-03",
+          "sha256": "a86296d7c77bc44a40e0f1e76eccc09f1075d92383590a8ce34d05028b297c9a"
         }
       ],
       "prior_notes": [
@@ -1692,7 +1708,7 @@
       "release": "Live dialog checks: Professional Truck Driving School 2026 and Kotra 2024/2025 rows had empty/dash outcomes; Illinois Valley Community College Advanced Automotive Technology dialog had no Program Outcomes section. No numeric outcomes normalized. Legacy linked Professional record rendered an empty template, not accepted as evidence of program absence.",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "IL Illinois workNet Approved Training Providers and Programs (ETPL) search Search for WIOA-approved training programs and compare program details. Program-outcome fields for employment and median wages; populated values not yet confirmed Program outcome tables exist; two sampled driving schools had empty/dash cells. WIOA-funded participants past three years Illinois",
+      "search": "IL Illinois workNet Approved Training Providers and Programs (ETPL) search Search for WIOA-approved training programs and compare program details. Current program-outcome fields; historical college completion, hiring and wage examples Program outcome tables exist; two sampled driving schools had empty/dash cells. WIOA-funded participants past three years Illinois",
       "review_disposition": "reviewed_external_evidence_gap",
       "remaining_action": "Ask the Illinois ETPL coordinator for one current populated independent-provider performance page or publisher export. The checked examples have empty outcome cells despite documented publication requirements."
     },
@@ -2984,6 +3000,50 @@
       "evidence_status": "Source excerpt",
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
       "search": "MO Missouri WIOA annual performance reports Annual WIOA reports with performance results by workforce region. Negotiated and achieved WIOA performance indicators Workforce regions, not individual training providers. See source-specific population  Missouri"
+    },
+    {
+      "id": "source-mo-114",
+      "state": "MO",
+      "name": "Missouri apprenticeship outcomes (2026)",
+      "url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf#page=6",
+      "lane": "workforce",
+      "description": "A state research brief on registered apprenticeships.",
+      "outcomes": "Completion, employment and annualized wages",
+      "coverage": "Occupation-level apprenticeship results, plus a separate college-enrollment analysis.",
+      "caveat": "The report does not compare college-program outcomes or resolve MoSCORES coverage. Completion for 2016–2025 starts equals completions divided by completed plus canceled apprenticeships; active apprentices are excluded.",
+      "release": "Missouri P20W / MDHEWD, 2026 brief",
+      "wioa": "Registered apprenticeships; WIOA funding not established",
+      "title_iv": "Not established",
+      "cohorts": "Measure-specific; see evidence scope",
+      "links": [
+        {
+          "label": "P20W research hub",
+          "url": "https://meric.mo.gov/p20w",
+          "locator": "P20W Insights"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "Publishes apprenticeship completion, employment and wage results by occupation.",
+          "quote": "Completion Premium - Annualized Wages 5-Years Post-exit",
+          "source_title": "Missouri Apprenticeship Outcomes Brief (2026)",
+          "source_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf",
+          "passage_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf#page=6",
+          "locator": "PDF page 6",
+          "scope": "2026 report; February 2026 apprenticeship snapshot, wages through 2024. Wage examples use 2010–2019 exits with continuous employment in the same industry; median quarterly wages ×4, December 2024 dollars. Employment cohorts vary by exhibit. Missouri UI coverage and missing identifiers limit matching. College enrollment is examined separately on page 8; provider types are not separated.",
+          "retrieval_date": "2026-12-03",
+          "sha256": "1a8c837464e3d8be61cee687f61626053ee9ce76be4c1c897b3da66d62794e42"
+        }
+      ],
+      "review_disposition": "outcome_publication_confirmed",
+      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
+      "rationale": "Separate workforce report. Its college section describes enrollment of apprentices, not outcomes of college programs. Do not promote MoSCORES or classify this as a shared outcome comparison.",
+      "added": true,
+      "featured": false,
+      "baseline_rows": [],
+      "prior_notes": [],
+      "evidence_status": "Source excerpt",
+      "search": "MO Missouri apprenticeship outcomes (2026) A state research brief on registered apprenticeships. Completion, employment and annualized wages Occupation-level apprenticeship results, plus a separate college-enrollment analysis. Registered apprenticeships; WIOA funding not established Measure-specific; see evidence scope Missouri"
     },
     {
       "id": "source-mo-31",

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-03",
+  "status": "One new outcome publication verified; Illinois historical display clarified.",
+  "new_publication_findings": [
+    "source-mo-114"
+  ],
+  "category_counts": {
+    "mixed": 14,
+    "shared": 4,
+    "background": 18,
+    "workforce": 63,
+    "uncertain": 14,
+    "federal": 1
+  },
+  "entries": [
+    {
+      "source_id": "source-mo-114",
+      "disposition": "outcome_publication_confirmed",
+      "rationale": "Separate workforce report. Its college section describes enrollment of apprentices, not outcomes of college programs. Do not promote MoSCORES or classify this as a shared outcome comparison.",
+      "evidence_file": "supplemental-sources.json"
+    },
+    {
+      "source_id": "source-il-18",
+      "disposition": "unresolved",
+      "latest_check": "October 15, 2015 guide. PDF pages 4 and 8 show DePaul completion, hiring and wage fields; DCG and Directions Training examples display no performance data. Page 9 compares program descriptions. These screenshots establish historical display only, not current independent-provider outcomes; no values normalized.",
+      "remaining_action": "Current populated independent-provider performance page or publisher export is still needed.",
+      "evidence_file": "validation-round-5-overrides.json"
+    },
+    {
+      "source_id": "source-mo-31",
+      "disposition": "unresolved",
+      "latest_check": "Independent apprenticeship brief verified. It does not establish MoSCORES noncollege-provider performance coverage."
+    }
+  ],
+  "remaining_gaps": "Fourteen sources remain uncertain; current SDWORKS and HireWYO gaps also remain. Round-four gap table remains applicable.",
+  "evidence_enforcement": "procedural_only"
+}

@@ -400,6 +400,18 @@
     "reviewed_on": "2026-12-03"
   },
   {
+    "source_id": "source-il-18",
+    "claim": "The historical guide illustrates populated university outcomes but empty independent-provider examples.",
+    "quote": "See participant results.",
+    "source_title": "Illinois workNet — WIOA Approved Training Programs Overview (2015)",
+    "source_url": "https://www.illinoisworknet.com/DownloadPrint/WIOA%20Approved%20Training%20Programs%20Overview.pdf",
+    "passage_url": "https://www.illinoisworknet.com/DownloadPrint/WIOA%20Approved%20Training%20Programs%20Overview.pdf#page=4",
+    "locator": "PDF page 4",
+    "scope": "October 15, 2015 guide. PDF pages 4 and 8 show DePaul completion, hiring and wage fields; DCG and Directions Training examples display no performance data. Page 9 compares program descriptions. These screenshots establish historical display only, not current independent-provider outcomes; no values normalized.",
+    "retrieval_date": "2026-12-03",
+    "sha256": "a86296d7c77bc44a40e0f1e76eccc09f1075d92383590a8ce34d05028b297c9a"
+  },
+  {
     "source_id": "source-il-107",
     "claim": "The study follows WIA and TAA training participants who exited in 2012Q2.",
     "quote": "WIA and TAA program participants who exited training in 2012Q2",
@@ -692,6 +704,18 @@
     "reviewed_on": "2026-12-03",
     "scope": "Missouri WIOA/WIGS PY2021 Performance Report and PY2022 Core Products Plan (MERIC)",
     "sha256": "d60f0b7f3b3411e96561b3978d4928390a982306bad9395e45147cbab585a9ec"
+  },
+  {
+    "source_id": "source-mo-114",
+    "claim": "Publishes apprenticeship completion, employment and wage results by occupation.",
+    "quote": "Completion Premium - Annualized Wages 5-Years Post-exit",
+    "source_title": "Missouri Apprenticeship Outcomes Brief (2026)",
+    "source_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf",
+    "passage_url": "https://meric.mo.gov/sites/g/files/zuston356/files/media/pdf/2026/05/Apprenticeship%20Outcomes%20Brief.pdf#page=6",
+    "locator": "PDF page 6",
+    "scope": "2026 report; February 2026 apprenticeship snapshot, wages through 2024. Wage examples use 2010–2019 exits with continuous employment in the same industry; median quarterly wages ×4, December 2024 dollars. Employment cohorts vary by exhibit. Missouri UI coverage and missing identifiers limit matching. College enrollment is examined separately on page 8; provider types are not separated.",
+    "retrieval_date": "2026-12-03",
+    "sha256": "1a8c837464e3d8be61cee687f61626053ee9ce76be4c1c897b3da66d62794e42"
   },
   {
     "source_id": "source-mo-31",
