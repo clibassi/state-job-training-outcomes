@@ -1067,6 +1067,19 @@
     "reviewed_on": "2026-12-03"
   },
   {
+    "source_id": "source-or-113",
+    "claim": "HECC publishes actual aggregate employment outcomes one year after WIOA workforce-training completion.",
+    "quote": "Percentage of workforce training participants who were employed one year after program completion.",
+    "source_title": "Oregon HECC — Key Performance Measures Summary 2025",
+    "source_url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf",
+    "passage_url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf#page=8",
+    "locator": "PDF page8, KPM17",
+    "scope": "2025 report; chart shows completion years2014–15 through2023–24. Page8 visually inspected. Adult WIOA-funded training aggregate; provider identities and noncollege share are not separated. Adjacent page9 reports a distinct college earnings measure. This does not verify LEARN program details or a current noncollege-provider example.",
+    "retrieval_date": "2026-12-02",
+    "reviewed_on": "2026-12-03",
+    "sha256": "fb11fdcc3be55c7d7252909d9e4fb16a524e702a566daf25710cea946ba96e23"
+  },
+  {
     "source_id": "source-pa-49",
     "claim": "Table 3 title.",
     "quote": "Top 100 PA Apprenticeship Programs by Apprentices who have Completed Between 2014-",

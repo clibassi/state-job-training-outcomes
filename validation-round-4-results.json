@@ -12,7 +12,7 @@
     "mixed": 14,
     "shared": 4,
     "background": 18,
-    "workforce": 61,
+    "workforce": 62,
     "uncertain": 14,
     "federal": 1
   },
@@ -153,7 +153,7 @@
       "source_id": "source-or-46",
       "name": "HECC LEARN Eligible Training Provider List Program Search",
       "disposition": "unresolved",
-      "latest_check": "Narrow discovery surfaced existing LEARN catalog and policy, not a verified populated outcome record. No retry of blocked data.oregon.gov.",
+      "latest_check": "Narrow discovery surfaced existing LEARN catalog and policy, not a verified populated outcome record. No retry of blocked data.oregon.gov. Retained HECC2025 KPM17 publishes actual aggregate WIOA employment; added as source-or-113. Provider types and LEARN rows remain unknown.",
       "prior_evidence": [
         "validation-batch-2-live.json"
       ],
@@ -211,5 +211,9 @@
     }
   ],
   "evidence_enforcement": "procedural_only",
-  "limits": "A source-specific gap is not evidence of nonexistence; no claim that every possible independent document has been exhausted. Current portal gaps remain after historical confirmation."
+  "limits": "A source-specific gap is not evidence of nonexistence; no claim that every possible independent document has been exhausted. Current portal gaps remain after historical confirmation.",
+  "additional_aggregate_publications": [
+    "source-or-113"
+  ],
+  "supporting_audit": "Luna/medium follow-up: IL IDES report already represented as source-il-107; OR KPM17 newly included; NY no new populated example. Parent visually verified OR page8 and matched receipt/hash."
 }

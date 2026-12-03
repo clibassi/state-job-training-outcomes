@@ -1,9 +1,9 @@
 {
   "built_on": "2026-12-03",
   "counts": {
-    "sources": 112,
-    "added": 49,
-    "document_checked": 82,
+    "sources": 113,
+    "added": 50,
+    "document_checked": 83,
     "states": 51,
     "baseline_source_groups": 63
   },
@@ -4287,13 +4287,18 @@
       "description": "Program information tool; relevant outcome coverage needs confirmation.",
       "outcomes": "Outcome publication not yet confirmed",
       "coverage": "Live catalog includes independent driving schools and community colleges.",
-      "caveat": "The search includes independent driving schools and colleges. Program links and the action menu did not open details in the inspected session; a functioning detail page or publisher report is needed.",
+      "caveat": "LEARN program-detail links did not expose a populated outcome page in the checked session. The separate HECC2025 report publishes aggregate WIOA employment, but does not identify provider types or resolve this program-level gap.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         51
       ],
-      "links": [],
+      "links": [
+        {
+          "url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf#page=8",
+          "label": "Separate source: aggregate WIOA outcomes"
+        }
+      ],
       "evidence": [
         {
           "claim": "Live search includes colleges and independent driving schools, but program details did not open in this session.",
@@ -4319,6 +4324,49 @@
       "search": "OR HECC LEARN Eligible Training Provider List Program Search Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Live catalog includes independent driving schools and community colleges. ETPL listing only (eligibility)  Oregon",
       "review_disposition": "reviewed_external_evidence_gap",
       "remaining_action": "Obtain a functioning HECC LEARN program-detail session or publisher-saved performance page; the checked links/menu did not expose details."
+    },
+    {
+      "id": "source-or-113",
+      "state": "OR",
+      "name": "Oregon HECC — WIOA training employment summary (2025)",
+      "url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf#page=8",
+      "description": "A state performance report with aggregate WIOA workforce-training employment outcomes.",
+      "outcomes": "Employment one year after program completion",
+      "coverage": "Adult WIOA training totals; separate college measures appear in the same report.",
+      "caveat": "Provider types are not separated, so these aggregates do not establish noncollege-provider outcomes. The LEARN program-detail gap remains unresolved.",
+      "release": "2025 report; workforce completion years2014–15 through2023–24.",
+      "wioa": "Adults completing federally funded WIOA training; not a named-provider comparison.",
+      "lane": "workforce",
+      "review_disposition": "aggregate_workforce_publication_confirmed",
+      "evidence": [
+        {
+          "claim": "HECC publishes actual aggregate employment outcomes one year after WIOA workforce-training completion.",
+          "quote": "Percentage of workforce training participants who were employed one year after program completion.",
+          "source_title": "Oregon HECC — Key Performance Measures Summary 2025",
+          "source_url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf",
+          "passage_url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf#page=8",
+          "locator": "PDF page8, KPM17",
+          "scope": "2025 report; chart shows completion years2014–15 through2023–24. Page8 visually inspected. Adult WIOA-funded training aggregate; provider identities and noncollege share are not separated. Adjacent page9 reports a distinct college earnings measure. This does not verify LEARN program details or a current noncollege-provider example.",
+          "retrieval_date": "2026-12-02",
+          "reviewed_on": "2026-12-03",
+          "sha256": "fb11fdcc3be55c7d7252909d9e4fb16a524e702a566daf25710cea946ba96e23"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.oregon.gov/highered/strategy-research/Documents/Performance/Key-Performance-Metrics-Report-Summary-2025.pdf#page=9",
+          "label": "Separate college earnings measure"
+        }
+      ],
+      "added": true,
+      "featured": false,
+      "baseline_rows": [],
+      "prior_notes": [],
+      "title_iv": "Not established",
+      "cohorts": "",
+      "evidence_status": "Source excerpt",
+      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
+      "search": "OR Oregon HECC — WIOA training employment summary (2025) A state performance report with aggregate WIOA workforce-training employment outcomes. Employment one year after program completion Adult WIOA training totals; separate college measures appear in the same report. Adults completing federally funded WIOA training; not a named-provider comparison.  Oregon"
     },
     {
       "id": "source-pa-49",
