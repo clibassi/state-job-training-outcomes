@@ -1,0 +1,215 @@
+{
+  "as_of": "2026-12-03",
+  "status": "Four additional publication findings verified; remaining factual gaps explicit.",
+  "scope": "Audit of16 unresolved entries, selected context classifications, and independent publisher-document discovery.",
+  "new_publication_findings": [
+    "source-ca-99",
+    "source-sd-52",
+    "source-wy-62",
+    "source-nv-112"
+  ],
+  "category_counts": {
+    "mixed": 14,
+    "shared": 4,
+    "background": 18,
+    "workforce": 61,
+    "uncertain": 14,
+    "federal": 1
+  },
+  "entries": [
+    {
+      "source_id": "source-ca-5",
+      "name": "CalJOBS Eligible Training Provider List / ETP Report; CWDB CAAL-Skills data portal",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-batch-2-live.json"
+      ],
+      "remaining_action": "Publisher or user must provide a working CalJOBS guest-session program performance page; include provider, reporting year and outcome labels.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-co-6",
+      "name": "CWDC ETPL wage-outcomes analysis",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain the blocked CWDC ETPL article/report from the publisher or a user-saved copy. CO WORC evidence belongs to the separate CO WORC card.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-de-9",
+      "name": "Delaware JobLink ETPL program search and Training Program Performance pages (Geographic Solutions platform)",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain publisher clearance or a user-saved JobLink performance page with populated values, provider identity and reporting year; no automated retry after HTTP 429.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-il-18",
+      "name": "Illinois workNet Approved Training Providers and Programs (ETPL) search",
+      "disposition": "unresolved",
+      "latest_check": "Narrow primary-document discovery found reporting guidance and aggregate WIOA dashboards, without a populated independent-provider ETPL example. Existing policy and empty-page findings preserved.",
+      "prior_evidence": [
+        "validation-round-3-live.json"
+      ],
+      "remaining_action": "Ask the Illinois ETPL coordinator for one current populated independent-provider performance page or publisher export. The checked examples have empty outcome cells despite documented publication requirements.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ia-15",
+      "name": "Iowa Student Outcomes portal (community college, university and IWD apprenticeship Tableau pages)",
+      "disposition": "unresolved",
+      "latest_check": "Retained publisher page explicitly describes apprenticeship employment and wage outcomes; screenshots establish participation only. No new request to failed portal.",
+      "prior_evidence": [
+        "validation-round-3-live.json"
+      ],
+      "remaining_action": "Restore portal access or obtain a publisher-saved apprenticeship outcome page/export identifying completion, employment or wages; participation counts alone are insufficient.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-mi-29",
+      "name": "Michigan Training Connect (MiTC) and MCDA 'ETPL outcomes' analysis",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain the MCDA ETPL article as a publisher/user-saved document with release and provider scope; no automated retry after HTTP 403.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-mo-31",
+      "name": "MoSCORES",
+      "disposition": "unresolved",
+      "latest_check": "Fourth targeted example (Cape Girardeau Practical Nurse-Day) has empty performance panels. No source-wide absence inferred.",
+      "prior_evidence": [
+        "validation-batch-2-live.json"
+      ],
+      "remaining_action": "Obtain a populated noncollege-provider Performance example and its reporting coverage. Four inspected examples had empty outcome panels; documentation describes private-provider reporting gaps.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nv-42",
+      "name": "Nevada ETPL on EmployNV / DETR SCP 1.12",
+      "disposition": "unresolved",
+      "latest_check": "Independent Workforce Connections PY2025 report confirmed and added as source-nv-112. This does not clear EmployNV access or coverage.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain a publisher-saved EmployNV program-performance example or report with provider identity and cohort; no blocked-host retry.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nh-38",
+      "name": "NH Works Job Match ETPL program outcomes (NHES PACIA)",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain a current NH Works program-performance page/report from the publisher. Retained policy documents establish requirements only; no blocked-host retry.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nj-39",
+      "name": "Training Explorer / My Career NJ",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain a publisher/user-saved current Training Explorer result and methodology distinguishing observed outcomes from projections; no blocked-host retry.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ny-43",
+      "name": "NYS ETPL V2 (Course Offering / Training Provider / Apprenticeship Search)",
+      "disposition": "unresolved",
+      "latest_check": "Search surfaced provider guide and policy only; dol.ny.gov has a retained403 and was not opened. Earlier UI exposed catalog fields only.",
+      "prior_evidence": [
+        "validation-batch-2-live.json"
+      ],
+      "remaining_action": "Ask NYS ETPL for the public performance-report destination or an outcome-bearing course record. The inspected course and offering tabs are catalog details only; this is not proof of source-wide absence.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-or-46",
+      "name": "HECC LEARN Eligible Training Provider List Program Search",
+      "disposition": "unresolved",
+      "latest_check": "Narrow discovery surfaced existing LEARN catalog and policy, not a verified populated outcome record. No retry of blocked data.oregon.gov.",
+      "prior_evidence": [
+        "validation-batch-2-live.json"
+      ],
+      "remaining_action": "Obtain a functioning HECC LEARN program-detail session or publisher-saved performance page; the checked links/menu did not expose details.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ri-50",
+      "name": "RI ETPL via DLT / GWB; Real Jobs RI performance reports; RILDS",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain a publisher/user-saved current ETPL performance page. The verified FY2025 UEP is separately listed and cannot certify ETPL provider coverage.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-sd-52",
+      "name": "South Dakota ETPL — 2019 completion report and SDWORKS",
+      "disposition": "historical_publication_current_gap",
+      "latest_check": "Historical completion publication confirmed from retained2019 PDF and operator identity page. Current SDWORKS session gap remains.",
+      "prior_evidence": [
+        "validation-round-3-live.json"
+      ],
+      "remaining_action": "Historical publication is verified. A working SDWORKS guest session or publisher-saved current outcome page is still needed to establish present coverage.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-tn-53",
+      "name": "Tennessee ETPL (jobs4tn) and TN DATA Education-to-Employment dashboard",
+      "disposition": "unresolved",
+      "latest_check": "Retained evidence and exact block/session disposition preserved; no bypass or retry. Independent reports already cataloged do not certify this product.",
+      "prior_evidence": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "remaining_action": "Obtain publisher-saved TN DATA/ETPL documentation and a noncollege-provider outcome example; no blocked-host retry.",
+      "constraint": "retained_access_block",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-wy-62",
+      "name": "Wyoming ETPL — historical provider outcomes (2021)",
+      "disposition": "historical_publication_current_gap",
+      "latest_check": "Historical2017–2019 provider outcomes confirmed from primary2021 report and table. Annual-report link redirected to council home; research-unit index exposed the report. Current HireWYO publication remains unverified.",
+      "prior_evidence": [
+        "validation-round-3-live.json"
+      ],
+      "remaining_action": "Historical publication is verified. A public current performance-report link or publisher-saved page is still needed to verify present HireWYO coverage.",
+      "constraint": "public_session_or_missing_outcome_example",
+      "reviewed_on": "2026-12-03"
+    }
+  ],
+  "evidence_enforcement": "procedural_only",
+  "limits": "A source-specific gap is not evidence of nonexistence; no claim that every possible independent document has been exhausted. Current portal gaps remain after historical confirmation."
+}

@@ -1,9 +1,9 @@
 {
   "built_on": "2026-12-03",
   "counts": {
-    "sources": 111,
-    "added": 48,
-    "document_checked": 81,
+    "sources": 112,
+    "added": 49,
+    "document_checked": 82,
     "states": 51,
     "baseline_source_groups": 63
   },
@@ -260,7 +260,7 @@
       "lane": "shared",
       "description": "One site with separate dashboards for colleges, technical centers and workforce programs.",
       "outcomes": "Employment and earnings; other measures vary by program",
-      "coverage": "Shared site, separate dashboards—not a single provider comparison table.",
+      "coverage": "Shared site, separate views—not a single provider comparison table.",
       "caveat": "Includes sector summaries. Program definitions and populations vary.",
       "evidence_status": "Source excerpt",
       "added": false,
@@ -343,7 +343,7 @@
         "oh-lead-workforce-success-data-details"
       ],
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "OH Workforce Success Measures One site with separate dashboards for colleges, technical centers and workforce programs. Employment and earnings; other measures vary by program Shared site, separate dashboards—not a single provider comparison table. all participants (WIOA and non-WIOA) OTC participants July 1 2020 to June 30 2021 (12,229) Ohio"
+      "search": "OH Workforce Success Measures One site with separate dashboards for colleges, technical centers and workforce programs. Employment and earnings; other measures vary by program Shared site, separate views—not a single provider comparison table. all participants (WIOA and non-WIOA) OTC participants July 1 2020 to June 30 2021 (12,229) Ohio"
     },
     {
       "id": "source-in-19",
@@ -865,15 +865,26 @@
     },
     {
       "state": "CA",
-      "name": "CAAL-Skills — workforce metrics report lead",
-      "url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-3_Statewide-Benchmarks_6.10.22_ACCESSIBLE.pdf",
-      "description": "The cited chapter provides statewide labor-market benchmarks; program-specific chapters remain a lead.",
-      "outcomes": "Statewide industry employment and earnings benchmarks",
-      "coverage": "The cited Chapter 3 reports statewide industry employment and earnings benchmarks, not participant or program outcomes.",
-      "caveat": "Chapter 3 reports statewide industry employment and earnings benchmarks. This chapter is labor-market context, not outcomes of training participants. Other CAAL-Skills chapters require separate review.",
-      "lane": "background",
-      "release": "2022 report chapter; QCEW statewide industry-sector employment/earnings, not graduates or training programs",
-      "links": [],
+      "name": "CAAL-Skills — apprenticeship and college outcomes (2022)",
+      "url": "https://cwdb.ca.gov/reports/",
+      "description": "A workforce-report series with separate chapters for apprenticeship, community-college CTE and other programs.",
+      "outcomes": "Employment and median earnings; completion and credential measures vary by chapter",
+      "coverage": "Apprenticeship and college outcomes in one report series, using separate chapters and populations.",
+      "caveat": "Historical FY2014–15 and FY2015–16 outcomes in the 2022 report. Apprenticeship combines workplace and classroom training; individual provider types are not separated. Chapter3 remains labor-market context. This does not resolve the CalJOBS access gap.",
+      "lane": "shared",
+      "release": "2022 CAAL-Skills Workforce Metrics Dashboard Report; chapters11 and13, FY2014–15 and FY2015–16.",
+      "links": [
+        {
+          "url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-13_DIR-DAS_ACCESSIBLE.pdf#page=8",
+          "label": "Apprenticeship outcomes: 2022 report",
+          "locator": "PDF page8"
+        },
+        {
+          "url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-11_CCCCO-CTE_ACCESSIBLE.pdf#page=7",
+          "label": "College CTE outcomes: same report series",
+          "locator": "PDF page7"
+        }
+      ],
       "evidence": [
         {
           "claim": "The cited Chapter 3 reports statewide industry employment and earnings benchmarks, not participant or program outcomes.",
@@ -885,6 +896,32 @@
           "scope": "2022 report chapter; QCEW statewide industry-sector employment/earnings, not graduates or training programs",
           "retrieval_date": "2026-12-02",
           "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The apprenticeship chapter publishes employment shares and median earnings for active participants, completers and withdrawals in two fiscal-year cohorts.",
+          "quote": "Completed the Program",
+          "source_title": "CAAL-Skills Workforce Metrics Dashboard Report 2022 — Chapter 13: State Certified Apprenticeship",
+          "source_url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-13_DIR-DAS_ACCESSIBLE.pdf",
+          "passage_url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-13_DIR-DAS_ACCESSIBLE.pdf#page=8",
+          "locator": "PDF page 8",
+          "scope": "2022 report; FY2014–15 and FY2015–16. Table 13.1.1.1 on PDF page8 visually inspected. Active apprentices use fiscal-year quarters; completers/withdrawals use quarters after exit. Chapter pages4–6 describe employer-based training with classroom instruction, including a small group of on-the-job-only trainees. No named-provider comparison or non-Title-IV classification.",
+          "retrieval_date": "2026-12-02",
+          "reviewed_on": "2026-12-03",
+          "sha256": "fd66a980d660a7101fa3618fef1a8dd17fe90836758cf610e5090f2b91f5823e",
+          "quote_check": "exact whitespace-normalized match"
+        },
+        {
+          "claim": "The same report series publishes community-college CTE completion, credential, employment and median-earnings tables.",
+          "quote": "2 Quarters After Exit",
+          "source_title": "CAAL-Skills Workforce Metrics Dashboard Report 2022 — Chapter 11: Community College CTE",
+          "source_url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-11_CCCCO-CTE_ACCESSIBLE.pdf",
+          "passage_url": "https://cwdb.ca.gov/wp-content/uploads/sites/43/2022/04/FINAL_Chapter-11_CCCCO-CTE_ACCESSIBLE.pdf#page=7",
+          "locator": "PDF page 7",
+          "scope": "2022 report; FY2014–15 and FY2015–16. Table 11.1.1.1 on PDF page7 visually inspected; college CTE population and exit/completion definitions are on pages4–6. Separate chapters have different populations; no comparable treatment-effect claim.",
+          "retrieval_date": "2026-12-02",
+          "reviewed_on": "2026-12-03",
+          "sha256": "15bd59e4eb6133fa8f4cc1fbb9e4d368b101969eab2c37977573b11ca674b589",
+          "quote_check": "exact whitespace-normalized match"
         }
       ],
       "packet_ids": [
@@ -900,9 +937,9 @@
       "cohorts": "",
       "evidence_status": "Source excerpt",
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "CA CAAL-Skills — workforce metrics report lead The cited chapter provides statewide labor-market benchmarks; program-specific chapters remain a lead. Statewide industry employment and earnings benchmarks The cited Chapter 3 reports statewide industry employment and earnings benchmarks, not participant or program outcomes. See source-specific population  California",
-      "review_disposition": "scope_resolved_context",
-      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred."
+      "search": "CA CAAL-Skills — apprenticeship and college outcomes (2022) A workforce-report series with separate chapters for apprenticeship, community-college CTE and other programs. Employment and median earnings; completion and credential measures vary by chapter Apprenticeship and college outcomes in one report series, using separate chapters and populations. See source-specific population  California",
+      "review_disposition": "outcome_publication_confirmed",
+      "remaining_action": "Current CalJOBS program-performance access remains separately unresolved under source-ca-5."
     },
     {
       "id": "source-ca-5",
@@ -1804,8 +1841,8 @@
       "lane": "uncertain",
       "description": "Program information tool; relevant outcome coverage needs confirmation.",
       "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "Retained pages cover college outcomes and registered-apprenticeship participation.",
-      "caveat": "The retained apprenticeship page reports participation counts, which do not establish post-training outcomes. The current portal returned a connection reset; fresh outcome verification requires restored access.",
+      "coverage": "Publisher documentation describes apprenticeship employment and wage outcomes alongside separate college pages; actual apprenticeship result display remains unverified.",
+      "caveat": "The retained publisher page documents outcomes beyond participation counts, but the inspected retained materials do not establish a populated apprenticeship outcome view. The live portal returned a connection reset. No source-wide absence is inferred.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
@@ -1823,6 +1860,19 @@
           "scope": "Page observed in retained portal capture, retrieved 2026-12-02; reports 9,485 active participants in 979 registered-apprenticeship programs (Q1 2025), a participation count rather than post-training outcome.",
           "retrieval_date": "2026-12-02",
           "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The retained Iowa publisher page explicitly describes apprenticeship employment and wage outcomes, beyond its displayed participation headline.",
+          "quote": "employment and wage outcomes of apprentices.",
+          "source_title": "Iowa Workforce Development | Iowa Student Outcomes",
+          "source_url": "https://iowastudentoutcomes.com/iowa-workforce-development",
+          "passage_url": "https://iowastudentoutcomes.com/iowa-workforce-development#:~:text=employment%20and%20wage%20outcomes%20of%20apprentices.",
+          "locator": "Description beneath registered-apprenticeship participation headline",
+          "scope": "Retained December2,2026 page; headline Q1 2025. Documents intended outcome coverage but does not verify actual displayed apprenticeship results, provider grain, reporting cohort, or current availability.",
+          "retrieval_date": "2026-12-02",
+          "reviewed_on": "2026-12-03",
+          "sha256": "dbf424a931d9cf103660663cfac7cc16252ee559d4dfee24cf89357b12a81fe0",
+          "quote_check": "exact match in retained HTML"
         }
       ],
       "prior_notes": [
@@ -1834,7 +1884,7 @@
       "release": "Access result only; no claim about source-wide outcome availability.",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "IA Iowa Student Outcomes portal (community college, university and IWD apprenticeship Tableau pages) Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Retained pages cover college outcomes and registered-apprenticeship participation. not stated not stated Iowa",
+      "search": "IA Iowa Student Outcomes portal (community college, university and IWD apprenticeship Tableau pages) Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Publisher documentation describes apprenticeship employment and wage outcomes alongside separate college pages; actual apprenticeship result display remains unverified. not stated not stated Iowa",
       "review_disposition": "reviewed_external_evidence_gap",
       "remaining_action": "Restore portal access or obtain a publisher-saved apprenticeship outcome page/export identifying completion, employment or wages; participation counts alone are insufficient."
     },
@@ -2944,7 +2994,7 @@
       "description": "A shared catalog of college programs and independent training providers, with program Performance pages.",
       "outcomes": "Employment rates and annualized median wages after completion, when available",
       "coverage": "Colleges and independent providers share the catalog; college outcomes were visibly populated.",
-      "caveat": "Three sampled independent providers—160 Driving Academy, C1 Truck Driver Training and Centriq—showed “No Data available.” This does not establish that all non-college results are absent.",
+      "caveat": "The inspected 160 Driving Academy, C1 Truck Driver Training, Centriq and Cape Girardeau Career & Technology Center examples had empty outcome panels. College results were populated. Missing results in these examples do not establish source-wide absence.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
@@ -2997,13 +3047,13 @@
           "reviewed_on": "2026-12-03"
         },
         {
-          "claim": "College performance values were visibly present; a third independent-provider example had no data.",
+          "claim": "A fourth noncollege-oriented catalog example, Cape Girardeau Career & Technology Center Practical Nurse-Day, showed empty earnings and employment panels.",
           "quote": "No Data available",
-          "source_title": "MoSCORES Performance pages",
+          "source_title": "MoSCORES — Cape Girardeau Career & Technology Center Practical Nurse-Day, Performance",
           "source_url": "https://scorecard.mo.gov/Search",
           "passage_url": "https://scorecard.mo.gov/Search",
-          "locator": "Search St Louis Community College, Accounting AAS (Associate Degree Other), then Performance; search Centriq Training - Kansas City, Full-Stack Coding Program (Certificate), then Performance. Session-specific selection has no stable deep link.",
-          "scope": "Live browser check. College earnings/employment bars visibly populated; Centriq showed empty outcome panels. No numeric dashboard values copied or normalized.",
+          "locator": "Search CAPE GIRARDEAU CAREER; select PRACTICAL NURSE- DAY (C1-CERTIFICATE 1 YEAR BUT < 2 YEAR); Performance tab. Session-specific page has no stable program link.",
+          "scope": "Live Chrome UI December3,2026. School identity, selected credential and empty performance panels inspected. Earlier three private-provider examples remain empty; no source-wide absence inferred. No dashboard values normalized.",
           "retrieval_date": "2026-12-03",
           "reviewed_on": "2026-12-03"
         }
@@ -3023,7 +3073,7 @@
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
       "search": "MO MoSCORES A shared catalog of college programs and independent training providers, with program Performance pages. Employment rates and annualized median wages after completion, when available Colleges and independent providers share the catalog; college outcomes were visibly populated. ETPL listing only (eligibility)  Missouri",
       "review_disposition": "reviewed_external_evidence_gap",
-      "remaining_action": "Ask the MoSCORES publisher for a populated independent-provider Performance example and its reporting coverage. Three checked independent-provider examples were empty; the methodology describes private-provider reporting gaps."
+      "remaining_action": "Obtain a populated noncollege-provider Performance example and its reporting coverage. Four inspected examples had empty outcome panels; documentation describes private-provider reporting gaps."
     },
     {
       "id": "source-mt-33",
@@ -3243,13 +3293,18 @@
       "description": "Program information tool; relevant outcome coverage needs confirmation.",
       "outcomes": "Outcome publication not yet confirmed",
       "coverage": "Non-college coverage needs confirmation; see the source-specific evidence.",
-      "caveat": "Source scope and current availability need confirmation.",
+      "caveat": "EmployNV program-performance coverage remains unverified under retained access blocks. The separate Workforce Connections report now supplies a verified Nevada college/noncollege outcome example.",
       "evidence_status": "Coverage qualified",
       "added": false,
       "baseline_rows": [
         47
       ],
-      "links": [],
+      "links": [
+        {
+          "url": "https://nvworkforceconnections.org/wp-content/uploads/2026/09/9171_ETP-performance_summary-PY25.pdf#page=2",
+          "label": "Separate source: Workforce Connections outcomes"
+        }
+      ],
       "evidence": [],
       "prior_notes": [
         "host refused our run (detr.nv.gov, labor.nv.gov, cms.detr.nv.gov); not fetched. State policy requires providers to submit performance and cost info per program and publishes the list through EmployNV; Nevada sought a waiver (2020) to report only WIOA participants. Workforce Connections (southern NV) says it publishes a quarterly ETPL performance scorecard. No program-row figures confirmed. Our run only found a 2013 NSHE report (college)."
@@ -3263,6 +3318,64 @@
       "search": "NV Nevada ETPL on EmployNV / DETR SCP 1.12 Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Non-college coverage needs confirmation; see the source-specific evidence. ETPL listing only (eligibility)  Nevada",
       "review_disposition": "reviewed_external_evidence_gap",
       "remaining_action": "Obtain a publisher-saved EmployNV program-performance example or report with provider identity and cohort; no blocked-host retry."
+    },
+    {
+      "id": "source-nv-112",
+      "state": "NV",
+      "name": "Workforce Connections — training-provider outcomes",
+      "url": "https://nvworkforceconnections.org/system-documents/eligible-training-provider-etp-documents/",
+      "description": "Southern Nevada workforce-board publication of training-provider performance.",
+      "outcomes": "Completion, employment, credentials and median earnings",
+      "coverage": "Culinary Academy of Las Vegas and college outcomes in one table.",
+      "caveat": "PY2025 annual report; completeness and measure validity are not independently audited. This is separate from the unresolved EmployNV portal.",
+      "release": "2025 Program Year annual report, published under September2026; checked December3,2026.",
+      "wioa": "Separate All Students Performance and WIOA Participants Performance columns.",
+      "evidence": [
+        {
+          "claim": "The report publishes Culinary Academy and Truckee Meadows Community College outcomes with separate all-student and WIOA columns.",
+          "quote": "All Students Performance",
+          "source_title": "Workforce Connections — ETP Performance Summary PY2025",
+          "source_url": "https://nvworkforceconnections.org/wp-content/uploads/2026/09/9171_ETP-performance_summary-PY25.pdf",
+          "passage_url": "https://nvworkforceconnections.org/wp-content/uploads/2026/09/9171_ETP-performance_summary-PY25.pdf#page=2",
+          "locator": "PDF page 2",
+          "scope": "PY2025 annual report. Page2 visually inspected: populated completion, Q2/Q4 employment, credential and Q2 median-earnings columns. A Southern Nevada board publication; statewide completeness is not established. Small counts, zeros and differing denominators require caution.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03",
+          "sha256": "3488f1848b12b8a9f76074981edb1ce5802b1b806fbeaa48243e5119b85ec22b"
+        },
+        {
+          "claim": "The academy describes its nonprofit vocational-training role.",
+          "quote": "is a nonprofit hospitality training organization",
+          "source_title": "Culinary Academy of Las Vegas — 2026 Program Guide",
+          "source_url": "https://www.theculinaryacademy.org/wp-content/uploads/2025/12/Program-Booklet-2026.pdf",
+          "passage_url": "https://www.theculinaryacademy.org/wp-content/uploads/2025/12/Program-Booklet-2026.pdf#page=2",
+          "locator": "PDF page 2",
+          "scope": "2026 guide. Supports distinguishing the academy from college examples; does not establish Title IV eligibility or identical funding populations.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://nvworkforceconnections.org/wp-content/uploads/2026/09/9171_ETP-performance_summary-PY25.pdf#page=2",
+          "label": "Open the PY2025 outcome table"
+        },
+        {
+          "url": "https://www.theculinaryacademy.org/wp-content/uploads/2025/12/Program-Booklet-2026.pdf#page=2",
+          "label": "About the nonprofit training academy"
+        }
+      ],
+      "lane": "mixed",
+      "review_disposition": "outcome_publication_confirmed",
+      "added": true,
+      "featured": false,
+      "baseline_rows": [],
+      "prior_notes": [],
+      "title_iv": "Not established",
+      "cohorts": "",
+      "evidence_status": "Source excerpt",
+      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
+      "search": "NV Workforce Connections — training-provider outcomes Southern Nevada workforce-board publication of training-provider performance. Completion, employment, credentials and median earnings Culinary Academy of Las Vegas and college outcomes in one table. Separate All Students Performance and WIOA Participants Performance columns.  Nevada"
     },
     {
       "id": "source-nh-38",
@@ -3735,11 +3848,11 @@
       "state": "NC",
       "name": "North Carolina Common Follow-up System",
       "url": "https://www.commerce.nc.gov/common-follow-system-evaluation-report",
-      "lane": "workforce",
+      "lane": "shared",
       "description": "Evaluation and operational reports covering education and workforce programs.",
       "outcomes": "Employment and earnings, including apprenticeship and workforce programs",
-      "coverage": "Workforce-program and education results share a reporting system; reporting levels differ.",
-      "caveat": "The 2025 evaluation report is publicly available. It includes statewide workforce-program and education outcomes, with differing populations and reporting levels; it does not establish a comparison of individual independent training providers alongside colleges.",
+      "coverage": "WIOA, apprenticeship and college outcomes in one report, with separate program chapters.",
+      "caveat": "The 2025 evaluation report presents workforce and education outcomes at differing aggregate levels. Customized training is college-delivered; individual independent training providers are not compared alongside colleges.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
@@ -3747,13 +3860,13 @@
       ],
       "links": [
         {
-          "url": "https://commerce.nc.gov/cfs-evaluation-report-2023-0/open",
-          "label": "2023 evaluation report",
-          "locator": ""
+          "url": "https://www.commerce.nc.gov/cfs-evaluation-report-2025/open",
+          "label": "2025 education and workforce outcomes report",
+          "locator": "Contents and program chapters"
         },
         {
-          "url": "https://www.commerce.nc.gov/cfs-evaluation-report-2025/open",
-          "label": "Report: cfs evaluation report 2025",
+          "url": "https://commerce.nc.gov/cfs-evaluation-report-2023-0/open",
+          "label": "2023 evaluation report",
           "locator": ""
         },
         {
@@ -3875,7 +3988,7 @@
         "nc-common-follow-up-system-evaluation-2025"
       ],
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "NC North Carolina Common Follow-up System Evaluation and operational reports covering education and workforce programs. Employment and earnings, including apprenticeship and workforce programs Workforce-program and education results share a reporting system; reporting levels differ. apprenticeship  North Carolina"
+      "search": "NC North Carolina Common Follow-up System Evaluation and operational reports covering education and workforce programs. Employment and earnings, including apprenticeship and workforce programs WIOA, apprenticeship and college outcomes in one report, with separate program chapters. apprenticeship  North Carolina"
     },
     {
       "id": "source-nd-36",
@@ -4740,19 +4853,30 @@
     {
       "id": "source-sd-52",
       "state": "SD",
-      "name": "South Dakota DLR ETPL (SDWORKS approved programs)",
-      "url": "https://dlr.sd.gov/workforce_services/individuals/training_opportunities/approved_programs.aspx",
-      "lane": "uncertain",
-      "description": "Program information tool; relevant outcome coverage needs confirmation.",
-      "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "Publisher directs readers to the SDWORKS approved-program list; landing page does not establish actual outcome values.",
-      "caveat": "The publisher’s public route reached SDWORKS Education Services, but the approved-program link failed with a session/bookmark restriction. A working guest session or publisher report is needed to establish outcomes.",
+      "name": "South Dakota ETPL — 2019 completion report and SDWORKS",
+      "url": "https://dlr.sd.gov/workforce_services/wdc/meetings/agenda_052219_j_etpl.pdf#page=1",
+      "lane": "mixed",
+      "description": "A historical ETPL review packet reports selected program completion results; the current catalog is in SDWORKS.",
+      "outcomes": "Historical completion counts and rates; anticipated wages elsewhere in the packet are projections",
+      "coverage": "The 2019 table places a workforce learning center beside technical-college programs.",
+      "caveat": "A selected, small-sample table of programs below a completion threshold, not a full statewide comparison. Cohort dates are unstated. The current SDWORKS guest route still fails at a session restriction; its outcome display remains unverified.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         65
       ],
-      "links": [],
+      "links": [
+        {
+          "url": "https://bhssc.org/education-workforce-development-1/",
+          "label": "About the workforce learning center",
+          "locator": "Division overview"
+        },
+        {
+          "url": "https://dlr.sd.gov/workforce_services/individuals/training_opportunities/approved_programs.aspx",
+          "label": "Current ETPL catalog landing page",
+          "locator": "SDWORKS access remains unresolved"
+        }
+      ],
       "evidence": [
         {
           "claim": "Publisher directs readers to the SDWORKS approved-program list; landing page does not establish actual outcome values.",
@@ -4775,20 +4899,55 @@
           "scope": "Live December3,2026; provider eligibility scope only. Public ETPL link click remained on Education Services; following its published URL yielded Time Out id5746900, bookmark/favorite prohibited. No outcome values reached.",
           "retrieval_date": "2026-12-03",
           "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "A public ETPL review table reports actual completion outcomes for the Career Learning Center of the Black Hills beside Southeast and Western Dakota technical-institute programs.",
+          "quote": "Career Learning Center of the Black Hills: Office and Accounting Assistant",
+          "source_title": "South Dakota DLR — May 2019 ETPL review packet",
+          "source_url": "https://dlr.sd.gov/workforce_services/wdc/meetings/agenda_052219_j_etpl.pdf",
+          "passage_url": "https://dlr.sd.gov/workforce_services/wdc/meetings/agenda_052219_j_etpl.pdf#page=1",
+          "locator": "PDF page 1",
+          "scope": "May17,2019 memorandum for May22 council meeting. Page1 visually inspected: selected continued applications below a completion threshold, with small counts including zero completions. Cohort dates are not stated. Later pages contain anticipated starting wages, which are not observed graduate earnings. No current SDWORKS access or complete ETPL coverage established.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03",
+          "sha256": "1d497788cc83a8872064e034e848bc02d5cdc21f5ba963fa1c299b035518f257",
+          "quote_check": "exact whitespace-normalized match"
+        },
+        {
+          "claim": "The operator identifies the Career Learning Center as its Education and Workforce Development division base.",
+          "quote": "Career Learning Center of the Black Hills",
+          "source_title": "Black Hills Special Services Cooperative — Education & Workforce Development",
+          "source_url": "https://bhssc.org/education-workforce-development-1/",
+          "passage_url": "https://bhssc.org/education-workforce-development-1/#:~:text=Career%20Learning%20Center%20of%20the%20Black%20Hills",
+          "locator": "Division overview and South Dakota School District footer",
+          "scope": "Publisher page fetched December3,2026. Noncollege organizational identity is an inference from the division description and school-district governance; Title IV eligibility has not been checked. This does not establish all historical organizational details in 2019.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The operator is a school-district cooperative; this supports distinguishing the learning center from the technical-college examples.",
+          "quote": "governed by elected school board members representing 12 South Dakota school districts",
+          "source_title": "Black Hills Special Services Cooperative — Education & Workforce Development",
+          "source_url": "https://bhssc.org/education-workforce-development-1/",
+          "passage_url": "https://bhssc.org/education-workforce-development-1/#:~:text=governed%20by%20elected%20school%20board%20members%20representing%2012%20South%20Dakota%20school%20districts",
+          "locator": "Division overview and South Dakota School District footer",
+          "scope": "Publisher page fetched December3,2026. Noncollege organizational identity is an inference from the division description and school-district governance; Title IV eligibility has not been checked. This does not establish all historical organizational details in 2019.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
         }
       ],
       "prior_notes": [
         "DLR ETPL policy 4.10 requires annual reports (completion, entered employment, median earnings, credential rate) and says performance will be public on DLR and TrainingProviderResults.gov, but the approved-programs page shows no metrics; the list lives in SDWORKS (not public/JS). Earlier 2018 packet had completion counts and anticipated wages only."
       ],
       "title_iv": "Unknown",
-      "wioa": "not stated",
+      "wioa": "ETPL eligibility-review packet for WIOA Adult, Dislocated Worker and Youth programs; participant funding status not separated.",
       "cohorts": "",
-      "release": "Current eligibility and navigation page.",
+      "release": "May17,2019 memorandum for May22,2019 council review; current SDWORKS session check December3,2026.",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "SD South Dakota DLR ETPL (SDWORKS approved programs) Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Publisher directs readers to the SDWORKS approved-program list; landing page does not establish actual outcome values. not stated  South Dakota",
-      "review_disposition": "reviewed_external_evidence_gap",
-      "remaining_action": "Obtain a working SDWORKS approved-program guest session or publisher-saved outcome report; session timeout/bookmark restriction prevented program inspection."
+      "search": "SD South Dakota ETPL — 2019 completion report and SDWORKS A historical ETPL review packet reports selected program completion results; the current catalog is in SDWORKS. Historical completion counts and rates; anticipated wages elsewhere in the packet are projections The 2019 table places a workforce learning center beside technical-college programs. ETPL eligibility-review packet for WIOA Adult, Dislocated Worker and Youth programs; participant funding status not separated.  South Dakota",
+      "review_disposition": "historical_outcomes_current_gap",
+      "remaining_action": "Historical publication is verified. A working SDWORKS guest session or publisher-saved current outcome page is still needed to establish present coverage."
     },
     {
       "id": "source-tn-53",
@@ -5452,19 +5611,31 @@
     {
       "id": "source-wy-62",
       "state": "WY",
-      "name": "Wyoming ETPL — approved training catalog",
-      "url": "https://dws.wyo.gov/dws-division/workforce-centers-and-program-operations/partners/etpl-training-providers",
-      "lane": "uncertain",
-      "description": "A public program list with provider, credential, duration, cost and eligibility information.",
-      "outcomes": "The inspected public sheet is a catalog; graduate outcomes remain unverified",
-      "coverage": "Independent providers and colleges appear in the publisher-linked program list.",
-      "caveat": "HireWYO presents training search through job-seeker registration. No account was created. Public performance results need a publisher-supplied link or report; reporting requirements alone do not prove publication.",
+      "name": "Wyoming ETPL — historical provider outcomes (2021)",
+      "url": "https://doe.state.wy.us/lmi/outcomes.htm",
+      "lane": "mixed",
+      "description": "A public research report and table on eligible-training-provider outcomes.",
+      "outcomes": "Completion, employment after training, and quarterly earnings",
+      "coverage": "Driving-school and college outcomes appear in the same historical table.",
+      "caveat": "Pooled FY2017–2019 data; many results suppressed and nonparticipant records missing. Current HireWYO outcome access remains unverified. The public catalog alone does not resolve it.",
       "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         90
       ],
       "links": [
+        {
+          "url": "https://doe.state.wy.us/lmi/WIOA_ETPL_T3.pdf#page=3",
+          "label": "2017–2019 provider outcome table"
+        },
+        {
+          "url": "https://doe.state.wy.us/lmi/WIOA_ETPL.pdf#page=7",
+          "label": "Methods, missingness and provider scope"
+        },
+        {
+          "url": "https://dws.wyo.gov/dws-division/workforce-centers-and-program-operations/partners/etpl-training-providers",
+          "label": "Current ETPL catalog"
+        },
         {
           "url": "https://docs.google.com/spreadsheets/d/1BTh71d-dHKyEUYOpYJaeJ7UQ6c1TNwgyVE76jHAKO3w/edit?gid=0",
           "label": "Open the publisher’s program catalog"
@@ -5503,20 +5674,44 @@
           "scope": "Live December3,2026. Registration route not pursued; directory task does not authorize creating a jobseeker account. Request a public performance report/link from publisher; no source-wide absence claim.",
           "retrieval_date": "2026-12-03",
           "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The same historical table publishes driving-school and college completion, employment and earnings results.",
+          "quote": "ATP The Sage Corporation",
+          "source_title": "Wyoming ETPL Table 3a: 2017–2019 outcomes",
+          "source_url": "https://doe.state.wy.us/lmi/WIOA_ETPL_T3.pdf",
+          "passage_url": "https://doe.state.wy.us/lmi/WIOA_ETPL_T3.pdf#page=3",
+          "locator": "PDF page 3",
+          "scope": "FY2017–FY2019 pooled. Sage and Mountain West driving-school WIOA rows and Northern Wyoming college rows visually inspected on page3; Casper nursing on page1. N/D, NULL and unavailable nonparticipant data must not be read as zero outcomes.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03",
+          "sha256": "5ae9e216d3a00af207b5cf3588705985868923148005590077be196e993b9bb1"
+        },
+        {
+          "claim": "The report identifies Sage as a truck-driving school and explains missing nonparticipant data and suppression.",
+          "quote": "a truck driving school that provides training",
+          "source_title": "Wyoming Eligible Training Providers Program Outcomes Report",
+          "source_url": "https://doe.state.wy.us/lmi/WIOA_ETPL.pdf",
+          "passage_url": "https://doe.state.wy.us/lmi/WIOA_ETPL.pdf#page=7",
+          "locator": "PDF page 7",
+          "scope": "April13,2021 report. Pages6–7 explain pooling, UI-wage linkage and suppression; publication is historical, not proof of current HireWYO availability. Title IV status is unverified.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03",
+          "sha256": "06157a344ea70a5d8daec773448714fcc80a36a8b29f916ce0c3264e68f2efec"
         }
       ],
       "prior_notes": [
         "Page links an ETPL list (Google Sheet) and HireWYO but says nothing about published outcomes; the sheet export could not be read (redirect/400). SLEDS dashboard (wysleds.org/workforce-outcomes) covers UW and community-college graduates; JS app; no non-college coverage confirmed. No apprenticeship outcomes publication found."
       ],
       "title_iv": "Unknown",
-      "wioa": "not stated",
+      "wioa": "WIOA rows are distinct from other program records; nonparticipant data are often unavailable.",
       "cohorts": "",
-      "release": "Current training-provider information page.",
+      "release": "April13,2021 report; pooled FY2017–FY2019 outcomes.",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "WY Wyoming ETPL — approved training catalog A public program list with provider, credential, duration, cost and eligibility information. The inspected public sheet is a catalog; graduate outcomes remain unverified Independent providers and colleges appear in the publisher-linked program list. not stated  Wyoming",
-      "review_disposition": "reviewed_external_evidence_gap",
-      "remaining_action": "Ask Wyoming DWS for a public performance-report link/export available without creating a job-seeker account; the public sheet contains catalog fields."
+      "search": "WY Wyoming ETPL — historical provider outcomes (2021) A public research report and table on eligible-training-provider outcomes. Completion, employment after training, and quarterly earnings Driving-school and college outcomes appear in the same historical table. WIOA rows are distinct from other program records; nonparticipant data are often unavailable.  Wyoming",
+      "review_disposition": "historical_outcomes_current_gap",
+      "remaining_action": "Historical publication is verified. A public current performance-report link or publisher-saved page is still needed to verify present HireWYO coverage."
     }
   ]
 }
