@@ -1,0 +1,487 @@
+{
+  "as_of": "2026-12-03",
+  "scope": "All 43 sources in Coverage to confirm at published commit40a6472",
+  "counts": {
+    "outcome_publication_confirmed": 8,
+    "reviewed_external_evidence_gap": 16,
+    "scope_resolved_context": 19
+  },
+  "entries": [
+    {
+      "source_id": "source-al-2",
+      "name": "ALAMAP apprenticeship handbook",
+      "disposition": "scope_resolved_context",
+      "finding": "ALAMAP handbook describes performance targets and restricted administrative progress reports, not a public outcome comparison.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ca-99",
+      "name": "CAAL-Skills — workforce metrics report lead",
+      "disposition": "scope_resolved_context",
+      "finding": "The cited Chapter 3 reports statewide industry employment and earnings benchmarks, not participant or program outcomes.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ca-5",
+      "name": "CalJOBS Eligible Training Provider List / ETP Report; CWDB CAAL-Skills data portal",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "EDD documents public browsing of CalJOBS eligible training providers without signing in; outcome values have not yet been checked.",
+      "remaining_action": "Publisher or user must provide a working CalJOBS guest-session program performance page; include provider, reporting year and outcome labels.",
+      "evidence_files": [
+        "validation-batch-2-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-co-6",
+      "name": "CWDC ETPL wage-outcomes analysis",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "The cited CWDC ETPL analysis page is not retained because cdle.colorado.gov was blocked. A separate retained CO WORC CrossPurpose report documents earnings before/after training for 677 valid participants matched to Colorado UI employer payroll; CrossPurpose is described as a nonprofit workforce-development provider offering six-month training. This supports one independent-provider example, not a statewide ETPL comparison.",
+      "remaining_action": "Obtain the blocked CWDC ETPL article/report from the publisher or a user-saved copy. CO WORC evidence belongs to the separate CO WORC card.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-de-9",
+      "name": "Delaware JobLink ETPL program search and Training Program Performance pages (Geographic Solutions platform)",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "The overnight packet confirms a historical HTTP 429 block. Candidate retained performance-page files in the older build snapshot contain only “Retry later” refusal bodies, not program records or outcome values. The 2022 manual and PY2024 annual-report requirement statement do not establish actual public outcome values.",
+      "remaining_action": "Obtain publisher clearance or a user-saved JobLink performance page with populated values, provider identity and reporting year; no automated retry after HTTP 429.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ga-12",
+      "name": "Georgia Higher Learning and Earnings (GHLE)",
+      "disposition": "scope_resolved_context",
+      "finding": "The 2018 report describes earnings for graduates of technical colleges and colleges/universities employed in Georgia.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-il-18",
+      "name": "Illinois workNet Approved Training Providers and Programs (ETPL) search",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "Illinois policy describes a public ETPL with performance and cost information, but this requirement does not resolve the empty outcome cells in inspected public examples.",
+      "remaining_action": "Ask the Illinois ETPL coordinator for one current populated independent-provider performance page or publisher export. The checked examples have empty outcome cells despite documented publication requirements.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-in-109",
+      "name": "Indiana Education and Workforce Development hub",
+      "disposition": "scope_resolved_context",
+      "finding": "The retained page describes an education/workforce data clearinghouse; it does not establish a specific training-provider outcome product.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ia-15",
+      "name": "Iowa Student Outcomes portal (community college, university and IWD apprenticeship Tableau pages)",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "Browser navigation returned ERR_CONNECTION_RESET; no HTTP status supplied.",
+      "remaining_action": "Restore portal access or obtain a publisher-saved apprenticeship outcome page/export identifying completion, employment or wages; participation counts alone are insufficient.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ks-20",
+      "name": "Kansas Training Information Program (K-TIP) report",
+      "disposition": "scope_resolved_context",
+      "finding": "K-TIP reports employment and wages for approved career-technical programs within public postsecondary education.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-me-76",
+      "name": "Maine workforce information report — source guide",
+      "disposition": "scope_resolved_context",
+      "finding": "The PY2023 source guide describes MPSO outcomes for graduates of partnering postsecondary institutions; separate ETPL/WIOA products are separate entries.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-md-26",
+      "name": "MLDS Center workforce outcome workbooks / PAR community college metrics",
+      "disposition": "scope_resolved_context",
+      "finding": "The retained index lists distinct reports for defined populations including public high-school graduates; it does not establish a general independent-provider outcome tool.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ma-24",
+      "name": "MassHire JobQuest — training performance",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "Populated completion, employment-entry and hourly placement-wage results are public for an independent driving school. The same JobQuest tool shows populated completion, employment-entry and placement-wage results for Massasoit Community College.",
+      "remaining_action": "No further action required for this directory classification. Preserve example-specific population and metric caveats.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-mi-110",
+      "name": "MI School Data — workforce hub",
+      "disposition": "scope_resolved_context",
+      "finding": "The retained workforce page lists median annual wages by field of study; it does not establish independent training-provider placement outcomes.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-mi-29",
+      "name": "Michigan Training Connect (MiTC) and MCDA 'ETPL outcomes' analysis",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "The retained MCDA packet records an HTTP 403 on michigan.gov robots.txt and explicitly says no data were collected. Other retained Michigan materials are education/workforce wage-by-field or college outcomes; they do not verify this ETPL article’s contents.",
+      "remaining_action": "Obtain the MCDA ETPL article as a publisher/user-saved document with release and provider scope; no automated retry after HTTP 403.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ms-98",
+      "name": "Mississippi Community College Report Cards",
+      "disposition": "scope_resolved_context",
+      "finding": "The report examines noncredit workforce training participants served through community colleges, alongside credit outcomes.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-mo-31",
+      "name": "MoSCORES",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "College performance values were visibly present; a third independent-provider example had no data.",
+      "remaining_action": "Ask the MoSCORES publisher for a populated independent-provider Performance example and its reporting coverage. Three checked independent-provider examples were empty; the methodology describes private-provider reporting gaps.",
+      "evidence_files": [
+        "validation-batch-2-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ne-37",
+      "name": "NEworks — training program outcomes",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "NEworks publishes populated completion, credential, employment and median earnings results for Roadmaster Drivers School; WIOA and all-student columns are distinguished.",
+      "remaining_action": "No further action required for this directory classification. College example requires publisher clearance after access block.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ne-111",
+      "name": "Nebraska NSWERS dashboards",
+      "disposition": "scope_resolved_context",
+      "finding": "The retained dashboard description defines a stable-job measure for former college students; it is separate from the NEworks training catalog.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nv-42",
+      "name": "Nevada ETPL on EmployNV / DETR SCP 1.12",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "The directory’s DETR/EmployNV ETPL entry and packet notes identify blocked DETR/NV labor hosts. Other retained Nevada materials concern public postsecondary completion/workforce outcomes and National Postsecondary Wage Records; those do not establish noncollege ETPL outcomes.",
+      "remaining_action": "Obtain a publisher-saved EmployNV program-performance example or report with provider identity and cohort; no blocked-host retry.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nh-38",
+      "name": "NH Works Job Match ETPL program outcomes (NHES PACIA)",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "A retained NH WIOA plan page lists median earnings after exit, employment and credential indicators; states that ETPL eligibility is decided program-by-program and identifies an online ETPL location. A separate retained page at that formerly named host now contains unrelated content, so no current ETPL outcome display is established.",
+      "remaining_action": "Obtain a current NH Works program-performance page/report from the publisher. Retained policy documents establish requirements only; no blocked-host retry.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nj-39",
+      "name": "Training Explorer / My Career NJ",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "My Career NJ host is blocked in the overnight packet; no current Training Explorer page or program row was retained. Existing notes about earnings projections, job likelihood, and an older Scorecard are search-summary leads, not verified primary evidence. NJ’s college dashboards are a distinct product and do not prove Training Explorer coverage.",
+      "remaining_action": "Obtain a publisher/user-saved current Training Explorer result and methodology distinguishing observed outcomes from projections; no blocked-host retry.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nm-40",
+      "name": "RISE NM Jobs and Wages dashboard (Looker)",
+      "disposition": "scope_resolved_context",
+      "finding": "RISE has a public-college graduate component and references adult education; provider-level independent-training outcomes are not established.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ny-43",
+      "name": "NYS ETPL V2 (Course Offering / Training Provider / Apprenticeship Search)",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "The public search mixes independent driving schools and colleges. The inspected Al Soranos course record exposed provider, course, cost, credential and offering details; no outcome section was identified.",
+      "remaining_action": "Ask NYS ETPL for the public performance-report destination or an outcome-bearing course record. The inspected course and offering tabs are catalog details only; this is not proof of source-wide absence.",
+      "evidence_files": [
+        "validation-batch-2-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ny-105",
+      "name": "New York — registered apprenticeship oversight",
+      "disposition": "scope_resolved_context",
+      "finding": "The audit concerns registered-apprenticeship completion oversight and tracking limitations, not post-training wage outcomes.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nc-34",
+      "name": "NC TOWER report builder",
+      "disposition": "scope_resolved_context",
+      "finding": "TOWER aggregates information on public-university, high-school, and community-college students; separate NCWorks/CFS reports are not evidence of TOWER coverage.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-nd-36",
+      "name": "ND Workforce Connection — training program outcomes",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "North Dakota publishes populated completion, credential, employment and earnings results for Commercial Education and Safety LLC; columns distinguish WIOA and all students.",
+      "remaining_action": "No further action required for this directory classification. College comparison requires publisher clearance after access block.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-oh-95",
+      "name": "Ohio Workforce Development Tools",
+      "disposition": "scope_resolved_context",
+      "finding": "Graduate supply is primarily IPEDS plus public college, university and Ohio Technical Center supplements; private programs outside IPEDS excluded.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ok-45",
+      "name": "EmployOklahoma — training program performance",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "Public related performance record contains completion, employment-count and earnings values for 160 Driving Academy CDL Training. The same tool publishes completion and earnings values for Tulsa Community College.",
+      "remaining_action": "No further action required for this directory classification. Preserve example-specific population and metric caveats.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-or-46",
+      "name": "HECC LEARN Eligible Training Provider List Program Search",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "Live search includes colleges and independent driving schools, but program details did not open in this session.",
+      "remaining_action": "Obtain a functioning HECC LEARN program-detail session or publisher-saved performance page; the checked links/menu did not expose details.",
+      "evidence_files": [
+        "validation-batch-2-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-pa-47",
+      "name": "Pennsylvania Workforce Pell policy report",
+      "disposition": "scope_resolved_context",
+      "finding": "The cited Workforce Pell report describes short-term-program approval and eligibility policy, not graduate or participant outcomes.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ri-50",
+      "name": "RI ETPL via DLT / GWB; Real Jobs RI performance reports; RILDS",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "FY2025 Unified Workforce Development Expenditure and Program Report covers state-defined employment/training programs and gives program-page participant, completion, credential, employment, wage, and cost measures. Its WIOA Title II Adult Education page reports employment and placement wage values; a separate RI Training School program page reports youth participants/completions but no placement wage. This is a mixed state-workforce report, not a uniform noncollege provider comparison.",
+      "remaining_action": "Obtain a publisher/user-saved current ETPL performance page. The verified FY2025 UEP is separately listed and cannot certify ETPL provider coverage.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-sc-101",
+      "name": "South Carolina Workforce Outcomes Dashboard",
+      "disposition": "scope_resolved_context",
+      "finding": "The tutorial defines degree and field-of-study program filters. The live dashboard has populated graduate outcomes but no named-provider filter; independent-provider inclusion remains unestablished.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-sc-106",
+      "name": "South Carolina — archived education and WIOA-program comparison",
+      "disposition": "scope_resolved_context",
+      "finding": "The 2017 report compares WIOA-associated program names with postsecondary graduate wages and cautions these are not WIOA participant results.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-sd-52",
+      "name": "South Dakota DLR ETPL (SDWORKS approved programs)",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "Publisher route reaches SDWORKS Education Services, but approved-program navigation fails at a session restriction.",
+      "remaining_action": "Obtain a working SDWORKS approved-program guest session or publisher-saved outcome report; session timeout/bookmark restriction prevented program inspection.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-tn-53",
+      "name": "Tennessee ETPL (jobs4tn) and TN DATA Education-to-Employment dashboard",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "The TN DATA dashboard archive packet was refused after a statewide host block. Prior notes describe E2E aggregates by program area including college/TCAT, and apprenticeship reports with statewide in-program wages; these are not current verified noncollege provider-level results.",
+      "remaining_action": "Obtain publisher-saved TN DATA/ETPL documentation and a noncollege-provider outcome example; no blocked-host retry.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-tx-93",
+      "name": "Texas CREWS — college and career-school dashboards",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "Career-school dashboard shows populated completion and in-field employment results. Separate college dashboard shows graduation and graduate wage results on the same CREWS site.",
+      "remaining_action": "No further action required for this directory classification. Preserve example-specific population and metric caveats.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-ut-55",
+      "name": "Utah Eligible Training Provider comparison",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "Mountain West Commercial Driving School displays wage and employment values, but the employment percentage exceeds 100%; wage period is unspecified. Two Salt Lake Community College examples had blank outcome fields.",
+      "remaining_action": "No further action required for this directory classification. Publisher must clarify the anomalous employment percentage and wage period before quantitative reuse.",
+      "evidence_files": [
+        "validation-batch-2-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-vt-57",
+      "name": "Vermont JobLink — program performance",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "Retained MedCerts program105 contains populated outcomes. Bryant University program563 reports completion but zero employment/wages. Provider identities linked through retained search pages13/24; no network retries.",
+      "remaining_action": "No further action required for this directory classification. Current coverage requires publisher clearance after the earlier HTTP 429; zero wage fields need clarification.",
+      "evidence_files": [
+        "validation-round-3-blocked-retained.json",
+        "validation-round-3-retained-additions.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-va-89",
+      "name": "Virginia Workforce Credential Grant reports",
+      "disposition": "scope_resolved_context",
+      "finding": "The FY2020 grant report covers state-funded noncredit credentials delivered through community colleges and a higher-education center; independent providers are not established.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-wa-64",
+      "name": "SBCTC After College Outcomes",
+      "disposition": "scope_resolved_context",
+      "finding": "SBCTC dashboards track exiting professional-technical and apprenticeship students in the college system; this does not establish independent-provider outcomes.",
+      "remaining_action": "Retain as explicitly labeled context. A future independent-provider claim would require a separate primary example; no source-wide absence inferred.",
+      "evidence_files": [
+        "validation-round-3-context.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-wv-61",
+      "name": "WorkForce West Virginia — training provider outcomes",
+      "disposition": "outcome_publication_confirmed",
+      "finding": "Public training detail shows completion, employment and earnings averages for Performance Training Solutions, LLC. Public training detail shows completion, employment and earnings averages for BridgeValley Community and Technical College.",
+      "remaining_action": "No further action required for this directory classification. Preserve example-specific population and metric caveats.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "source_id": "source-wy-62",
+      "name": "Wyoming ETPL — approved training catalog",
+      "disposition": "reviewed_external_evidence_gap",
+      "finding": "Publisher-linked ETPL sheet exposes provider, program, costs, credential, duration and eligibility columns; it is a program catalog, not a populated outcome report. HireWYO public home presents training search as a job-seeker registration feature; no public outcome report was reached.",
+      "remaining_action": "Ask Wyoming DWS for a public performance-report link/export available without creating a job-seeker account; the public sheet contains catalog fields.",
+      "evidence_files": [
+        "validation-round-3-live.json"
+      ],
+      "reviewed_on": "2026-12-03"
+    }
+  ],
+  "evidence_enforcement": "Procedural only; no documentation-harness mechanical gate.",
+  "conduct_exception": "The Nebraska landing-page preflight did not match the previously blocked linked NEworks host. A program example was inspected before a new security block stopped navigation. The missed historical receipt and new block are retained; no further NEworks requests permitted."
+}

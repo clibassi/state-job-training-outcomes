@@ -1,3 +1,5 @@
+> **Latest verification:** See [the completed43-entry review](verification-update.md) for current source classifications and remaining gaps. The discovery reconciliation below preserves earlier findings; newer source evidence takes precedence.
+
 # Coverage and reconciliation — December 3, 2026
 
 The directory contains **111 source entries**, including **48 additions beyond the ZIP**, and preserves all **93 original rows** in the accompanying review. The original rows group into 63 source entries. The source index has 245 primary and supporting links; supporting report editions and examples share their product entry.

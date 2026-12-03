@@ -1,17 +1,11 @@
-# Expanded State Job Training Outcomes directory
+# State Job Training Outcomes
 
-Public website: https://clibassi.github.io/state-job-training-outcomes/
+[Open the source directory](https://clibassi.github.io/state-job-training-outcomes/) · [Latest verification and gaps](https://clibassi.github.io/state-job-training-outcomes/verification-update.html)
 
-Published on GitHub Pages December 3, 2026. See publication.json and qa/live-verification.json.
+A directory of 111 source websites covering 50 states, DC and federal references. It includes 48 source entries beyond the original ZIP and separates mixed college/non-college tools, shared sites, workforce reports, reviewed background sources and unresolved leads.
 
-Open **index.html** directly in a browser. It works without a server, external scripts, fonts or network requests. External source links require internet access. The page supports search, state and source-type filters, six suggested starting links and eight sources in the college/non-college outcome filter. All source links remain available with JavaScript disabled.
+The December 3, 2026 follow-up reviewed all 43 remaining entries: 8 outcome confirmations, 19 context dispositions and 16 unresolved access/evidence gaps. The site now has 11 mixed-outcome sources, 2 shared sites, 62 workforce sources, 19 background sources, 16 unconfirmed leads and 1 federal reference.
 
-The original Downloads ZIP is unchanged. `inventory-data.json` and `original-index.html` preserve its files exactly. `original-review.html` provides an explicitly labeled, standalone version of the earlier figures and notes.
+Source names are primary links. Supporting reports, example programs, short excerpts, dates and release scopes appear within each card. Provider type, WIOA funding and Title IV status are separate questions. Inclusion does not certify complete coverage or comparable measurements.
 
-The finished directory is a source-finding artifact, not a dataset admission or integration project. No collection plans, workflow claims, app code or deployed services were changed.
-
-See `reconciliation.md` for coverage and gaps, `research-scope.html` for the broader candidate screen, `citation-trail.json` for excerpts and locators, and `qa/verification.json` for browser checks.
-
-Rebuild with `python3 reconcile.py`, then `python3 build.py`. The reconciliation script only reads retained files and writes this directory; it does not fetch sources. `supplemental-sources.json` contains the separately reviewed later discoveries. `reviewed-evidence.json` contains the first focused checks; `validation-overrides.json` applies the later source corrections. `verification-queue.json` records all 47 review dispositions. `verify.mjs` uses the existing project Playwright installation.
-
-Evidence enforcement for this directory remains procedural. Exact-quote/hash checks and browser tests do not establish semantic entailment, current website availability or complete source coverage.
+See citation-trail.json and validation-round-3-results.json for the citation and disposition records. Evidence enforcement remains procedural. No dashboard outcome values were normalized or integrated into a comparison dataset.
