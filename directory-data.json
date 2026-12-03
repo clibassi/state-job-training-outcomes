@@ -3,7 +3,7 @@
   "counts": {
     "sources": 111,
     "added": 48,
-    "document_checked": 74,
+    "document_checked": 78,
     "states": 51,
     "baseline_source_groups": 63
   },
@@ -410,6 +410,66 @@
       "featured": true,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
       "search": "IN Indiana INTraining — program performance A public training catalog with program-specific performance tabs. Completer employment, annual median earnings and credential attainment Populated results checked for Abaci Dental Solutions and Ivy Tech Community College. ETPL listing only (eligibility) not stated Indiana"
+    },
+    {
+      "id": "source-ma-24",
+      "state": "MA",
+      "name": "MassHire JobQuest — training performance",
+      "url": "https://jobquest.mass.gov/JobQuest/Training.aspx",
+      "lane": "mixed",
+      "description": "A public program finder with completion, employment and placement-wage results.",
+      "outcomes": "Completion, entry into employment and hourly placement wages",
+      "coverage": "Populated results checked for J & J Driving School and Massasoit Community College.",
+      "caveat": "Both examples report Program Year 2025. Their approval labels differ (ITA and Section 30); this does not establish identical funding populations or non-Title-IV status.",
+      "evidence_status": "Source excerpt",
+      "added": false,
+      "baseline_rows": [
+        27
+      ],
+      "links": [
+        {
+          "url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1006022",
+          "label": "Example: J & J Driving School CDL A"
+        },
+        {
+          "url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1000868",
+          "label": "Example: Massasoit Community College Medical Assistant"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "Populated completion, employment-entry and hourly placement-wage results are public for an independent driving school.",
+          "quote": "Participants Hourly Placement Wage:",
+          "source_title": "MassHire JobQuest — J & J Driving School CDL A",
+          "source_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1006022",
+          "passage_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1006022#:~:text=Participants%20Hourly%20Placement%20Wage%3A",
+          "locator": "Performance Summary",
+          "scope": "Live December 3, 2026; Program Year2025; course approved ITA. Dashboard display evidence only; no outcome values normalized; provider Title IV status not established.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The same JobQuest tool shows populated completion, employment-entry and placement-wage results for Massasoit Community College.",
+          "quote": "Participants Hourly Placement Wage:",
+          "source_title": "MassHire JobQuest — Massasoit Community College Medical Assistant",
+          "source_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1000868",
+          "passage_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1000868#:~:text=Participants%20Hourly%20Placement%20Wage%3A",
+          "locator": "Performance Summary",
+          "scope": "Live December 3, 2026; Program Year2025; course approved Section30. Different approval labels do not establish matching funding populations. Display evidence only; no values normalized.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
+      "prior_notes": [
+        "Policy DCS 14-106 requires outcomes for ALL students in ETPL programs (Q2/Q4 employment, Q2 median earnings; FY27 continuing eligibility minimum 30%/35% employment and $4,500 Q2 median wage per search snippet). Public course search with program rows not located; mass.gov returned 403 on one fetch (not retried); jobquest host did not resolve. Existing leads are statewide WIOA annual narratives (PY21-PY23) with no program rows; also dol.gov blocked."
+      ],
+      "title_iv": "Unknown",
+      "wioa": "Example approvals: ITA for J & J; Section 30 for Massasoit",
+      "cohorts": "",
+      "release": "Live source review December 3, 2026; see example-specific reporting scope.",
+      "featured": true,
+      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
+      "search": "MA MassHire JobQuest — training performance A public program finder with completion, employment and placement-wage results. Completion, entry into employment and hourly placement wages Populated results checked for J & J Driving School and Massasoit Community College. Example approvals: ITA for J & J; Section 30 for Massasoit  Massachusetts"
     },
     {
       "id": "source-wi-60",
@@ -2255,34 +2315,6 @@
       "search": "MD Maryland WIOA annual performance report Maryland’s annual WIOA narrative, separate from its ETPL provider workbook. Employment, earnings, credentials and skill gains Workforce-program reporting; provider coverage differs from the ETPL workbook. See source-specific population  Maryland"
     },
     {
-      "id": "source-ma-24",
-      "state": "MA",
-      "name": "MassHire ETPL via TrainingPro / JobQuest (public search)",
-      "url": "https://www.mass.gov/info-details/eligible-training-provider-list-etpl-requirements",
-      "lane": "uncertain",
-      "description": "Program information tool; relevant outcome coverage needs confirmation.",
-      "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "Non-college coverage needs confirmation; see the source-specific evidence.",
-      "caveat": "The source could not be fully inspected in this pass. Relevant provider coverage and public outcome values remain unknown.",
-      "evidence_status": "Coverage qualified",
-      "added": false,
-      "baseline_rows": [
-        27
-      ],
-      "links": [],
-      "evidence": [],
-      "prior_notes": [
-        "Policy DCS 14-106 requires outcomes for ALL students in ETPL programs (Q2/Q4 employment, Q2 median earnings; FY27 continuing eligibility minimum 30%/35% employment and $4,500 Q2 median wage per search snippet). Public course search with program rows not located; mass.gov returned 403 on one fetch (not retried); jobquest host did not resolve. Existing leads are statewide WIOA annual narratives (PY21-PY23) with no program rows; also dol.gov blocked."
-      ],
-      "title_iv": "Unknown",
-      "wioa": "all participants (WIOA and non-WIOA)",
-      "cohorts": "",
-      "release": "Access result only; no claim about source-wide outcome availability.",
-      "featured": false,
-      "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "MA MassHire ETPL via TrainingPro / JobQuest (public search) Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Non-college coverage needs confirmation; see the source-specific evidence. all participants (WIOA and non-WIOA)  Massachusetts"
-    },
-    {
       "state": "MA",
       "name": "Massachusetts WIOA annual performance reports",
       "url": "https://www.mass.gov/doc/ma-py2022-wioa-annual-report-january-2024/download",
@@ -3787,30 +3819,47 @@
     {
       "id": "source-nd-36",
       "state": "ND",
-      "name": "ND WIOA Eligible Training Providers list (ndworkforceconnection) and Insights Post Secondary Outcomes",
+      "name": "ND Workforce Connection — training program outcomes",
       "url": "https://jobsnd.com/job-seeker/training-opportunities",
-      "lane": "uncertain",
-      "description": "Program information tool; relevant outcome coverage needs confirmation.",
-      "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "Non-college coverage needs confirmation; see the source-specific evidence.",
-      "caveat": "The source could not be fully inspected in this pass. Relevant provider coverage and public outcome values remain unknown.",
-      "evidence_status": "Coverage qualified",
+      "lane": "workforce",
+      "description": "A public training catalog with program performance for WIOA and all students.",
+      "outcomes": "Completion, credentials, employment and second-quarter median earnings",
+      "coverage": "Populated outcomes checked for Commercial Education and Safety LLC’s truck-driving program.",
+      "caveat": "Selected Program Year 2025 uses available certified years in a rolling approach. The comparison page returned an access block; a populated college example remains unverified.",
+      "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         41
       ],
-      "links": [],
-      "evidence": [],
+      "links": [
+        {
+          "url": "https://www.ndworkforceconnection.com/vosnet/guest.aspx?guesttype=IND&whereto=ETPLPROGRAMS",
+          "label": "ND Workforce Connection — Program Details, Consumer Reporting System"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "North Dakota publishes populated completion, credential, employment and earnings results for Commercial Education and Safety LLC; columns distinguish WIOA and all students.",
+          "quote": "Median Earnings Q2 After Exit",
+          "source_title": "ND Workforce Connection — Program Details, Consumer Reporting System",
+          "source_url": "https://www.ndworkforceconnection.com/vosnet/guest.aspx?guesttype=IND&whereto=ETPLPROGRAMS",
+          "passage_url": "https://www.ndworkforceconnection.com/vosnet/guest.aspx?guesttype=IND&whereto=ETPLPROGRAMS",
+          "locator": "Open 160-hour Class A Behind-the-Wheel Training Program, Commercial Education and Safety LLC; Program / Service Performance. Program link uses opaque encrypted parameters.",
+          "scope": "Live December3,2026; Program Year2025; publisher notes four-year rolling approach using available certified years. Display evidence only, no values normalized. View Comparisons returned Incapsula Request unsuccessful; stopped host immediately. College outcome example not yet verified.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
       "prior_notes": [
         "ETPL list shows titles and lengths only per Job Service page; WDC policy sets 70% performance level, SLDS wage matching for NDUS institutions. Insights (insights.nd.gov/Workforce/PostSecondaryOutcomes) is the likely outcomes tool but not opened (JS dashboard; scope unconfirmed, NDUS graduates likely). Queries: ND ETPL outcomes; ND SLDS workforce training outcomes."
       ],
       "title_iv": "unknown",
       "wioa": "ETPL listing only (eligibility)",
       "cohorts": "",
-      "release": "Access result only; no claim about source-wide outcome availability.",
+      "release": "Live source review December 3, 2026; see example-specific reporting scope.",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "ND ND WIOA Eligible Training Providers list (ndworkforceconnection) and Insights Post Secondary Outcomes Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Non-college coverage needs confirmation; see the source-specific evidence. ETPL listing only (eligibility)  North Dakota"
+      "search": "ND ND Workforce Connection — training program outcomes A public training catalog with program performance for WIOA and all students. Completion, credentials, employment and second-quarter median earnings Populated outcomes checked for Commercial Education and Safety LLC’s truck-driving program. ETPL listing only (eligibility)  North Dakota"
     },
     {
       "state": "OH",
@@ -3981,30 +4030,62 @@
     {
       "id": "source-ok-45",
       "state": "OK",
-      "name": "Oklahoma ETPL search (EmployOklahoma)",
+      "name": "EmployOklahoma — training program performance",
       "url": "https://www.employoklahoma.gov/etpl/s/e-t-p-l-search",
-      "lane": "uncertain",
-      "description": "Program information tool; relevant outcome coverage needs confirmation.",
-      "outcomes": "Outcome publication not yet confirmed",
-      "coverage": "Non-college coverage needs confirmation; see the source-specific evidence.",
-      "caveat": "The source could not be fully inspected in this pass. Relevant provider coverage and public outcome values remain unknown.",
-      "evidence_status": "Coverage qualified",
+      "lane": "mixed",
+      "description": "A public training catalog with outcome records under each program’s Related tab.",
+      "outcomes": "Completion counts, employment counts and quarterly earnings",
+      "coverage": "Populated results checked for 160 Driving Academy and Tulsa Community College.",
+      "caveat": "Reporting dates differ (2023 and 2025). The college record shows zero employment counts despite populated earnings, and its fourth-quarter earnings require clarification. Publication is established; comparability and data quality are not.",
+      "evidence_status": "Source excerpt",
       "added": false,
       "baseline_rows": [
         50
       ],
-      "links": [],
-      "evidence": [],
+      "links": [
+        {
+          "url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MUlFEAW",
+          "label": "Example: 160 Driving Academy performance measures"
+        },
+        {
+          "url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MetkEAC",
+          "label": "Example: Tulsa Community College Medical Laboratory Technology performance"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "Public related performance record contains completion, employment-count and earnings values for 160 Driving Academy CDL Training.",
+          "quote": "Median Earnings in 2nd Qtr After Exit",
+          "source_title": "EmployOklahoma — 160 Driving Academy performance measures",
+          "source_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MUlFEAW",
+          "passage_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MUlFEAW",
+          "locator": "Details; label also repeats in help control, direct report URL is reliable locator.",
+          "scope": "Live December3,2026; Reporting Date7/1/2023. Display evidence only; no values normalized. Report linked from program a1Pcs00000ROoP7EAL Related tab.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "The same tool publishes completion and earnings values for Tulsa Community College.",
+          "quote": "Median Earnings in 2nd Qtr After Exit",
+          "source_title": "EmployOklahoma — Tulsa Community College Medical Laboratory Technology performance",
+          "source_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MetkEAC",
+          "passage_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MetkEAC",
+          "locator": "Details; program a1Pcs00000Px9YjEAJ Related tab; repeated help label makes direct report URL preferable.",
+          "scope": "Live December3,2026; Reporting Date5/23/2025. Employment numerator/denominator fields show zero despite populated earnings; fourth-quarter average differs sharply. These are publication findings, not validated comparable estimates. No values normalized.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
       "prior_notes": [
         "Salesforce app, no outcome figures visible on the landing page. CareerTech FY25 annual report reports skills-center completers and average hourly wage but statewide and PDF too large to read here (10 MB limit). OK had not submitted PY2024 data to TrainingProviderResults.gov."
       ],
       "title_iv": "unknown",
       "wioa": "ETPL listing only (eligibility)",
       "cohorts": "",
-      "release": "Access result only; no claim about source-wide outcome availability.",
+      "release": "Live source review December 3, 2026; see example-specific reporting scope.",
       "featured": false,
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "OK Oklahoma ETPL search (EmployOklahoma) Program information tool; relevant outcome coverage needs confirmation. Outcome publication not yet confirmed Non-college coverage needs confirmation; see the source-specific evidence. ETPL listing only (eligibility)  Oklahoma"
+      "search": "OK EmployOklahoma — training program performance A public training catalog with outcome records under each program’s Related tab. Completion counts, employment counts and quarterly earnings Populated results checked for 160 Driving Academy and Tulsa Community College. ETPL listing only (eligibility)  Oklahoma"
     },
     {
       "id": "source-or-46",
@@ -4650,16 +4731,48 @@
     },
     {
       "state": "TX",
-      "name": "Texas CREWS",
+      "name": "Texas CREWS — college and career-school dashboards",
       "url": "https://txcrews.org/",
-      "description": "Education-to-workforce dashboards, distinct from TWC’s ETPL performance workbook.",
-      "outcomes": "Graduate earnings; career-school coverage remains unconfirmed",
-      "coverage": "CREWS provider and outcome coverage remains unverified.",
-      "caveat": "The retained page is a JavaScript shell. Separate TWC ETPL reports do not establish what CREWS itself publishes.",
-      "lane": "uncertain",
-      "release": "Shell captured 2026-10-08 (HTTP 200); no program/provider population or outcome statement available in retained page; evidence reviewed December 3, 2026.",
-      "links": [],
-      "evidence": [],
+      "description": "One site with separate dashboards for public colleges, universities and career schools.",
+      "outcomes": "Career-school completion and in-field employment; college graduation and graduate wages",
+      "coverage": "Populated dashboards checked for 160 Driving Academy and Austin Community College.",
+      "caveat": "Different dashboards use different measures and cohorts. The inspected career-school dashboard does not show wages; college wage results should not be attributed to career schools.",
+      "lane": "shared",
+      "release": "Live source review December 3, 2026; see example-specific reporting scope.",
+      "links": [
+        {
+          "url": "https://txcrews.org/career-school-dashboard/147",
+          "label": "Example: 160 Driving Academy"
+        },
+        {
+          "url": "https://txcrews.org/school-dashboard/111",
+          "label": "Example: Austin Community College"
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "Career-school dashboard shows populated completion and in-field employment results.",
+          "quote": "Defined as percentage of completers employed within their field.",
+          "source_title": "Texas CREWS — 160 Driving Academy",
+          "source_url": "https://txcrews.org/career-school-dashboard/147",
+          "passage_url": "https://txcrews.org/career-school-dashboard/147#:~:text=Defined%20as%20percentage%20of%20completers%20employed%20within%20their%20field.",
+          "locator": "School Profile; employment-rate footnote",
+          "scope": "Live December3,2026; school profile2024, history2015–2024 with some missing years. No career-school wage metric shown on inspected dashboard. Dashboard display evidence only, no numerical values normalized.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        },
+        {
+          "claim": "Separate college dashboard shows graduation and graduate wage results on the same CREWS site.",
+          "quote": "Median First Year Wages by Degree Level - 2023 Graduates",
+          "source_title": "Texas CREWS — Austin Community College",
+          "source_url": "https://txcrews.org/school-dashboard/111",
+          "passage_url": "https://txcrews.org/school-dashboard/111#:~:text=Median%20First%20Year%20Wages%20by%20Degree%20Level%20%2D%202023%20Graduates",
+          "locator": "School Profile and graduate wage tables",
+          "scope": "Live December3,2026; college graduate cohort2023, wage year2024. Different outcome measures and cohorts from career-school dashboard; not a common side-by-side provider table. Display evidence only.",
+          "retrieval_date": "2026-12-03",
+          "reviewed_on": "2026-12-03"
+        }
+      ],
       "packet_ids": [
         "tx-crews"
       ],
@@ -4671,9 +4784,9 @@
       "title_iv": "Not established",
       "wioa": "See source-specific population",
       "cohorts": "",
-      "evidence_status": "Coverage unconfirmed",
+      "evidence_status": "Source excerpt",
       "verification_scope": "Only the quoted primary-document claims were rechecked. Broader source descriptions preserve the retained research scope; unconfirmed provider coverage and current availability remain qualified.",
-      "search": "TX Texas CREWS Education-to-workforce dashboards, distinct from TWC’s ETPL performance workbook. Graduate earnings; career-school coverage remains unconfirmed CREWS provider and outcome coverage remains unverified. See source-specific population  Texas"
+      "search": "TX Texas CREWS — college and career-school dashboards One site with separate dashboards for public colleges, universities and career schools. Career-school completion and in-field employment; college graduation and graduate wages Populated dashboards checked for 160 Driving Academy and Austin Community College. See source-specific population  Texas"
     },
     {
       "state": "TX",

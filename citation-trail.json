@@ -137,6 +137,30 @@
     "retrieval_date": "2026-12-03"
   },
   {
+    "source_id": "source-ma-24",
+    "claim": "Populated completion, employment-entry and hourly placement-wage results are public for an independent driving school.",
+    "quote": "Participants Hourly Placement Wage:",
+    "source_title": "MassHire JobQuest — J & J Driving School CDL A",
+    "source_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1006022",
+    "passage_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1006022#:~:text=Participants%20Hourly%20Placement%20Wage%3A",
+    "locator": "Performance Summary",
+    "scope": "Live December 3, 2026; Program Year2025; course approved ITA. Dashboard display evidence only; no outcome values normalized; provider Title IV status not established.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "source_id": "source-ma-24",
+    "claim": "The same JobQuest tool shows populated completion, employment-entry and placement-wage results for Massasoit Community College.",
+    "quote": "Participants Hourly Placement Wage:",
+    "source_title": "MassHire JobQuest — Massasoit Community College Medical Assistant",
+    "source_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1000868",
+    "passage_url": "https://jobquest.mass.gov/JobQuest/TrainingDetails.aspx?ti=1000868#:~:text=Participants%20Hourly%20Placement%20Wage%3A",
+    "locator": "Performance Summary",
+    "scope": "Live December 3, 2026; Program Year2025; course approved Section30. Different approval labels do not establish matching funding populations. Display evidence only; no values normalized.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
     "source_id": "source-wi-60",
     "claim": "Populated completion, credential, employment and wage results appear for both an independent driving school and a technical college.",
     "quote": "Employment Outcomes (Completions Only)",
@@ -866,6 +890,18 @@
     "reviewed_on": "2026-12-03"
   },
   {
+    "source_id": "source-nd-36",
+    "claim": "North Dakota publishes populated completion, credential, employment and earnings results for Commercial Education and Safety LLC; columns distinguish WIOA and all students.",
+    "quote": "Median Earnings Q2 After Exit",
+    "source_title": "ND Workforce Connection — Program Details, Consumer Reporting System",
+    "source_url": "https://www.ndworkforceconnection.com/vosnet/guest.aspx?guesttype=IND&whereto=ETPLPROGRAMS",
+    "passage_url": "https://www.ndworkforceconnection.com/vosnet/guest.aspx?guesttype=IND&whereto=ETPLPROGRAMS",
+    "locator": "Open 160-hour Class A Behind-the-Wheel Training Program, Commercial Education and Safety LLC; Program / Service Performance. Program link uses opaque encrypted parameters.",
+    "scope": "Live December3,2026; Program Year2025; publisher notes four-year rolling approach using available certified years. Display evidence only, no values normalized. View Comparisons returned Incapsula Request unsuccessful; stopped host immediately. College outcome example not yet verified.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
     "source_id": "source-oh-96",
     "claim": "Definition of measure 1 (sentence continues on the next line).",
     "quote": "Education, training, or employment 2nd quarter after exit: The percentage of program participants that are in unsubsidized employment,",
@@ -916,6 +952,30 @@
     "retrieval_date": "2026-12-01",
     "reviewed_on": "2026-12-03",
     "sha256": "b03e2077ebe26f965f1da6b7e610fdb7472188c11b107a985fe241d561ecfefb"
+  },
+  {
+    "source_id": "source-ok-45",
+    "claim": "Public related performance record contains completion, employment-count and earnings values for 160 Driving Academy CDL Training.",
+    "quote": "Median Earnings in 2nd Qtr After Exit",
+    "source_title": "EmployOklahoma — 160 Driving Academy performance measures",
+    "source_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MUlFEAW",
+    "passage_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MUlFEAW",
+    "locator": "Details; label also repeats in help control, direct report URL is reliable locator.",
+    "scope": "Live December3,2026; Reporting Date7/1/2023. Display evidence only; no values normalized. Report linked from program a1Pcs00000ROoP7EAL Related tab.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "source_id": "source-ok-45",
+    "claim": "The same tool publishes completion and earnings values for Tulsa Community College.",
+    "quote": "Median Earnings in 2nd Qtr After Exit",
+    "source_title": "EmployOklahoma — Tulsa Community College Medical Laboratory Technology performance",
+    "source_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MetkEAC",
+    "passage_url": "https://www.employoklahoma.gov/etpl/s/detail/a3Vcs000004MetkEAC",
+    "locator": "Details; program a1Pcs00000Px9YjEAJ Related tab; repeated help label makes direct report URL preferable.",
+    "scope": "Live December3,2026; Reporting Date5/23/2025. Employment numerator/denominator fields show zero despite populated earnings; fourth-quarter average differs sharply. These are publication findings, not validated comparable estimates. No values normalized.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
   },
   {
     "source_id": "source-or-46",
@@ -1094,6 +1154,30 @@
     "passage_url": "https://dlr.sd.gov/workforce_services/individuals/training_opportunities/approved_programs.aspx#:~:text=choose%20ETPL%20Approved%20Programs%20from%20the%20options%20listed",
     "locator": "Publisher page text",
     "scope": "Current eligibility and navigation page.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "source_id": "source-tx-93",
+    "claim": "Career-school dashboard shows populated completion and in-field employment results.",
+    "quote": "Defined as percentage of completers employed within their field.",
+    "source_title": "Texas CREWS — 160 Driving Academy",
+    "source_url": "https://txcrews.org/career-school-dashboard/147",
+    "passage_url": "https://txcrews.org/career-school-dashboard/147#:~:text=Defined%20as%20percentage%20of%20completers%20employed%20within%20their%20field.",
+    "locator": "School Profile; employment-rate footnote",
+    "scope": "Live December3,2026; school profile2024, history2015–2024 with some missing years. No career-school wage metric shown on inspected dashboard. Dashboard display evidence only, no numerical values normalized.",
+    "retrieval_date": "2026-12-03",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "source_id": "source-tx-93",
+    "claim": "Separate college dashboard shows graduation and graduate wage results on the same CREWS site.",
+    "quote": "Median First Year Wages by Degree Level - 2023 Graduates",
+    "source_title": "Texas CREWS — Austin Community College",
+    "source_url": "https://txcrews.org/school-dashboard/111",
+    "passage_url": "https://txcrews.org/school-dashboard/111#:~:text=Median%20First%20Year%20Wages%20by%20Degree%20Level%20%2D%202023%20Graduates",
+    "locator": "School Profile and graduate wage tables",
+    "scope": "Live December3,2026; college graduate cohort2023, wage year2024. Different outcome measures and cohorts from career-school dashboard; not a common side-by-side provider table. Display evidence only.",
     "retrieval_date": "2026-12-03",
     "reviewed_on": "2026-12-03"
   },
